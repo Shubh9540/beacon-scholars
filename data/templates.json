@@ -1,0 +1,2908 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "DM Sans",
+      "displayFontFamily": "Lora"
+    },
+    "Footer": {
+      "logo": "/main logo/logo.webp",
+      "logoAlt": "Beacon Scholars Logo",
+      "taglineWhite": "Small-Group Mentoring.",
+      "taglineAccent": "Practical Careers.",
+      "quickLinksTitle": "Institution",
+      "quickLinks": [
+        {
+          "id": "f-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "f-about",
+          "label": "About Us",
+          "href": "/about"
+        },
+        {
+          "id": "f-programs",
+          "label": "All Programs",
+          "href": "/programs"
+        },
+        {
+          "id": "f-admissions",
+          "label": "Admissions Guide",
+          "href": "/admissions"
+        },
+        {
+          "id": "f-faculty",
+          "label": "Faculty & Mentors",
+          "href": "/faculty"
+        },
+        {
+          "id": "f-contact",
+          "label": "Contact Us",
+          "href": "/contact"
+        }
+      ],
+      "resourcesTitle": "Student & Campus",
+      "resourceLinks": [
+        {
+          "id": "f-placements",
+          "label": "Placements",
+          "href": "/placements"
+        },
+        {
+          "id": "f-scholarships",
+          "label": "Scholarships",
+          "href": "/scholarships"
+        },
+        {
+          "id": "f-notices",
+          "label": "Academic Notices",
+          "href": "/notices"
+        },
+        {
+          "id": "f-blog",
+          "label": "Stories & Journal",
+          "href": "/blog"
+        },
+        {
+          "id": "f-privacy",
+          "label": "Privacy Policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "id": "f-terms",
+          "label": "Terms of Use",
+          "href": "/terms"
+        },
+        {
+          "id": "f-sitemap",
+          "label": "Site Map",
+          "href": "/sitemap"
+        }
+      ],
+      "addressTitle": "Campus Address",
+      "address": "123 Main St, New York, NY, USA",
+      "emailTitle": "Admissions Email",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "phoneTitle": "Admissions Desk",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "socialLinks": [
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Beacon Scholars on Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Beacon Scholars on Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "Beacon Scholars on YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "soc-li",
+          "platform": "linkedin",
+          "label": "Beacon Scholars on LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ],
+      "copyrightPrefix": "© 2026",
+      "copyrightBrand": "Beacon Scholars",
+      "copyrightSuffix": "All Rights Reserved.",
+      "poweredByPrefix": "| Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "Education": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "EducationHeader": {
+              "logo": "/main logo/logo.webp",
+              "logoAlt": "Beacon Scholars",
+              "ctaLabel": "Apply Now",
+              "ctaHref": "/admissions",
+              "openMenuLabel": "Open navigation menu",
+              "closeMenuLabel": "Close navigation menu",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-institution",
+                  "label": "Institution",
+                  "href": "/about",
+                  "children": [
+                    {
+                      "id": "nav-about",
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "id": "nav-affiliations",
+                      "label": "Affiliations & Boards",
+                      "href": "/affiliations"
+                    },
+                    {
+                      "id": "nav-faculty",
+                      "label": "Faculty & Mentors",
+                      "href": "/faculty"
+                    },
+                    {
+                      "id": "nav-research",
+                      "label": "Research & Workshops",
+                      "href": "/research"
+                    },
+                    {
+                      "id": "nav-alumni",
+                      "label": "Our Graduates",
+                      "href": "/alumni"
+                    },
+                    {
+                      "id": "nav-sitemap",
+                      "label": "Site Map",
+                      "href": "/sitemap"
+                    },
+                    {
+                      "id": "nav-privacy",
+                      "label": "Privacy Policy",
+                      "href": "/privacy-policy"
+                    },
+                    {
+                      "id": "nav-terms",
+                      "label": "Terms of Use",
+                      "href": "/terms"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-academics",
+                  "label": "Academics",
+                  "href": "/programs",
+                  "children": [
+                    {
+                      "id": "nav-programs",
+                      "label": "All Programs",
+                      "href": "/programs"
+                    },
+                    {
+                      "id": "nav-examinations",
+                      "label": "Examinations & Results",
+                      "href": "/examinations"
+                    },
+                    {
+                      "id": "nav-placements",
+                      "label": "Career & Placements",
+                      "href": "/placements"
+                    },
+                    {
+                      "id": "nav-library",
+                      "label": "Library & Study Hall",
+                      "href": "/library"
+                    },
+                    {
+                      "id": "nav-downloads",
+                      "label": "Downloads & Forms",
+                      "href": "/downloads"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-admissions",
+                  "label": "Admissions",
+                  "href": "/admissions",
+                  "children": [
+                    {
+                      "id": "nav-adm-guide",
+                      "label": "Admissions Guide",
+                      "href": "/admissions"
+                    },
+                    {
+                      "id": "nav-scholarships",
+                      "label": "Scholarships & Aid",
+                      "href": "/scholarships"
+                    },
+                    {
+                      "id": "nav-notices",
+                      "label": "Academic Notices",
+                      "href": "/notices"
+                    },
+                    {
+                      "id": "nav-faq",
+                      "label": "Admissions FAQ",
+                      "href": "/faq"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-campus-life",
+                  "label": "Campus Life",
+                  "href": "/campus",
+                  "children": [
+                    {
+                      "id": "nav-campus",
+                      "label": "Campus & Facilities",
+                      "href": "/campus"
+                    },
+                    {
+                      "id": "nav-hostel",
+                      "label": "Student Hostels",
+                      "href": "/hostel"
+                    },
+                    {
+                      "id": "nav-events",
+                      "label": "Events & Clubs",
+                      "href": "/events"
+                    },
+                    {
+                      "id": "nav-support",
+                      "label": "Student Support",
+                      "href": "/student-support"
+                    },
+                    {
+                      "id": "nav-blog",
+                      "label": "Stories & Journal",
+                      "href": "/blog"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-contact",
+                  "label": "Contact",
+                  "href": "/contact"
+                }
+              ]
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "EducationHero": {
+              "eyebrow": "Accredited Undergraduate & Career College",
+              "headlineWhite": "Learning Built Around Real",
+              "headlineAccent": "Mentorship & Craft",
+              "subtitle": "At Beacon Scholars, students learn in small seminar groups of eighteen, spend half their week in studio and field workshops, and graduate with honest career guidance and portfolio work they are proud to share.",
+              "primaryCtaLabel": "Explore Programs",
+              "primaryCtaHref": "/programs",
+              "secondaryCtaLabel": "Book a Campus Visit",
+              "secondaryCtaHref": "/admissions",
+              "image": "/images/campus/hero-campus.webp",
+              "imageAlt": "Students walking across the sunlit brick walkways of Beacon Scholars campus",
+              "highlights": [
+                {
+                  "id": "hh-1",
+                  "value": "18 Acres",
+                  "label": "Green Campus"
+                },
+                {
+                  "id": "hh-2",
+                  "value": "94%",
+                  "label": "Graduate Placement"
+                },
+                {
+                  "id": "hh-3",
+                  "value": "4 Boards",
+                  "label": "Accredited Councils"
+                }
+              ]
+            }
+          }
+        },
+        "Journey": {
+          "variants": {
+            "EducationJourney": {
+              "eyebrow": "Learning Journey",
+              "titleWhite": "From First Conversation to",
+              "titleAccent": "Career Launch",
+              "subtitle": "Every student follows a clear, supportive rhythm from enrollment through graduation without getting lost in a crowded lecture hall.",
+              "steps": [
+                {
+                  "id": "step-admissions",
+                  "stepNumber": "01",
+                  "icon": "admissions",
+                  "title": "Thoughtful Admissions",
+                  "description": "Meet an academic advisor one-on-one with your family to choose a degree or diploma that fits your strengths and goals."
+                },
+                {
+                  "id": "step-mentorship",
+                  "stepNumber": "02",
+                  "icon": "mentorship",
+                  "title": "Faculty Mentorship",
+                  "description": "Weekly small-group tutorials keep every student known by name, with steady feedback on writing, projects, and study habits."
+                },
+                {
+                  "id": "step-labs",
+                  "stepNumber": "03",
+                  "icon": "labs",
+                  "title": "Practical Workshops",
+                  "description": "Build real case studies, studio models, field reports, and community health audits alongside practicing professionals."
+                },
+                {
+                  "id": "step-career",
+                  "stepNumber": "04",
+                  "icon": "career",
+                  "title": "Career Launch",
+                  "description": "Complete supervised internships in your final year with mock interviews, portfolio reviews, and direct employer introductions."
+                }
+              ]
+            }
+          }
+        },
+        "Affiliations": {
+          "variants": {
+            "EducationAffiliations": {
+              "eyebrow": "Affiliations & Partner Boards",
+              "titleWhite": "Recognized Credentials That",
+              "titleAccent": "Carry Weight",
+              "subtitle": "Our degrees and postgraduate diplomas are audited and recognized by four independent academic and professional councils.",
+              "ctaLabel": "View All Accreditations",
+              "ctaHref": "/affiliations",
+              "detailLinkLabel": "View Board Details",
+              "partners": [
+                {
+                  "id": "board-meridian-council",
+                  "name": "Meridian Higher Education Council",
+                  "shortCode": "MHEC",
+                  "category": "University Degree Recognition",
+                  "recognition": "Chartered Liberal & Applied Sciences",
+                  "description": "Validates our three-year undergraduate degree curricula in Applied Data & Economics and Clinical Psychology for national transfer and postgraduate entry.",
+                  "websiteLabel": "Degree Charter Verified",
+                  "established": "1998",
+                  "accreditationCode": "MHEC-NY-4082",
+                  "fullDetails": "The Meridian Higher Education Council conducts annual curriculum reviews, external examiner moderation, and faculty credential audits across all Beacon Scholars degree cohorts.",
+                  "benefits": [
+                    "Credits recognized across 60+ partner universities",
+                    "External examiner oversight on final-year dissertations",
+                    "Direct eligibility for graduate fellowships and civil exams"
+                  ]
+                },
+                {
+                  "id": "board-national-design-guild",
+                  "name": "National Guild of Architecture & Design",
+                  "shortCode": "NGAD",
+                  "category": "Studio & Built Environment",
+                  "recognition": "Accredited Studio Practice",
+                  "description": "Oversees studio hours, sustainable material workshops, and portfolio benchmarks for our four-year Sustainable Architecture program.",
+                  "websiteLabel": "Studio Standards Verified",
+                  "established": "2004",
+                  "accreditationCode": "NGAD-STU-119",
+                  "fullDetails": "NGAD evaluates physical drafting studios, timber and daylighting workshops, and graduating student portfolios twice each academic year.",
+                  "benefits": [
+                    "Exemption from preliminary studio competency exams",
+                    "Annual jury reviews by practicing regional architects",
+                    "Access to national green-building field competitions"
+                  ]
+                },
+                {
+                  "id": "board-atlantic-commerce-board",
+                  "name": "Atlantic Board of Commerce & Taxation",
+                  "shortCode": "ABCT",
+                  "category": "Finance & Accounting Standards",
+                  "recognition": "Chartered Commerce Pathway",
+                  "description": "Aligns our Modern Commerce & Taxation syllabus with current municipal tax law, statutory auditing, and small-business bookkeeping.",
+                  "websiteLabel": "Commerce Syllabus Verified",
+                  "established": "2001",
+                  "accreditationCode": "ABCT-COM-774",
+                  "fullDetails": "ABCT ensures that students graduate fluent in real tax filings, audit trails, and ethical financial reporting used by regional accounting firms.",
+                  "benefits": [
+                    "Fast-track exemptions on foundational accounting papers",
+                    "Paid spring tax-clinic practicum placements",
+                    "Employer-reviewed capstone audit projects"
+                  ]
+                },
+                {
+                  "id": "board-civic-health-alliance",
+                  "name": "Civic Health & Care Management Alliance",
+                  "shortCode": "CHCMA",
+                  "category": "Health Administration & Media",
+                  "recognition": "Clinical & Civic Practice",
+                  "description": "Supports hospital administration practicums and ethical community reporting standards for Healthcare Management and Journalism students.",
+                  "websiteLabel": "Practicum Network Verified",
+                  "established": "2009",
+                  "accreditationCode": "CHCMA-HLT-305",
+                  "fullDetails": "CHCMA connects Beacon Scholars students with partner community hospitals, public clinics, and civic newsrooms for supervised fieldwork.",
+                  "benefits": [
+                    "Guaranteed 16-week supervised clinic or newsroom placement",
+                    "Ethics and patient-privacy training certification",
+                    "Mentorship from practicing hospital directors and editors"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "EducationAboutUs": {
+              "eyebrow": "About Us",
+              "titleWhite": "A College Where Students Are",
+              "titleAccent": "Known by Name",
+              "highlightBrand": "Beacon Scholars",
+              "paragraph1": "We founded Beacon Scholars with a simple conviction: college works best when classrooms stay small enough for real conversation and faculty take the time to know how each student thinks.",
+              "paragraph2": "Instead of packing two hundred students into anonymous halls, our mentors lead lively roundtables, practical studio sessions, and honest career check-ins that prepare graduates for meaningful work.",
+              "paragraph3": "Across eighteen acres of sunlit brick walkways, oak reading rooms, and active craft studios, our 38 full-time faculty mentors guide students from their very first seminar paper through supervised internships and graduate placements.",
+              "ctaLabel": "Read Our Story",
+              "ctaHref": "/about",
+              "showcaseImages": [
+                {
+                  "id": "about-img-1",
+                  "image": "/images/campus/about-seminar.jpg",
+                  "alt": "Small group of students and professor in a sunlit seminar room",
+                  "styleLabel": "18-Seat Seminars"
+                },
+                {
+                  "id": "about-img-2",
+                  "image": "/images/programs/prog-architecture.jpg",
+                  "alt": "Students building a sustainable architecture model in the studio",
+                  "styleLabel": "Hands-On Studios"
+                },
+                {
+                  "id": "about-img-3",
+                  "image": "/images/campus/counseling-session.jpg",
+                  "alt": "Academic advisor meeting with student and parent",
+                  "styleLabel": "Family Guidance"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "EducationServices": {
+              "eyebrow": "Academic Programs",
+              "titleWhite": "Courses Built for",
+              "titleAccent": "Practical Mastery",
+              "subtitle": "Six focused degrees and postgraduate diplomas taught through seminars, workshops, and supervised fieldwork.",
+              "viewAllLabel": "View All Programs",
+              "viewAllHref": "/programs",
+              "detailCtaLabel": "Explore Curriculum",
+              "items": [
+                {
+                  "id": "prog-applied-data-economics",
+                  "title": "B.Sc. Applied Data & Economics",
+                  "level": "Undergraduate",
+                  "duration": "3 Years",
+                  "affiliation": "Meridian Higher Education Council (MHEC)",
+                  "eligibility": "High School Diploma with Mathematics",
+                  "description": "Understand household markets, public policy, and statistical reasoning using real civic datasets and clear economic writing.",
+                  "overview": "This degree pairs foundational microeconomics and macroeconomics with practical statistical analysis. Students spend their final year researching local housing, labor, and municipal budgets with faculty mentors.",
+                  "highlights": [
+                    "Weekly economic policy roundtables with faculty",
+                    "Hands-on statistical modeling with public datasets",
+                    "12-week summer internship with policy or research teams"
+                  ],
+                  "careers": [
+                    "Economic Research Analyst",
+                    "Public Policy Associate",
+                    "Operations & Pricing Planner",
+                    "Municipal Budget Advisor"
+                  ],
+                  "image": "/images/programs/prog-data-economics.jpg",
+                  "alt": "Students analyzing economic charts and spreadsheets in the library"
+                },
+                {
+                  "id": "prog-sustainable-architecture",
+                  "title": "B.Des. Sustainable Architecture",
+                  "level": "Undergraduate",
+                  "duration": "4 Years",
+                  "affiliation": "National Guild of Architecture & Design (NGAD)",
+                  "eligibility": "High School Diploma + Studio Portfolio Review",
+                  "description": "Design passive-solar buildings, timber structures, and walkable neighborhoods through physical scale models and site visits.",
+                  "overview": "Taught in bright drafting studios, this program emphasizes climate-responsive design, low-carbon materials, and hands-on woodworking and daylighting tests.",
+                  "highlights": [
+                    "Dedicated drafting desk for every studio student",
+                    "Full-scale timber and masonry joinery workshops",
+                    "Biannual design juries with practicing architects"
+                  ],
+                  "careers": [
+                    "Junior Architectural Designer",
+                    "Sustainable Building Consultant",
+                    "Urban Design Associate",
+                    "Site & Heritage Planner"
+                  ],
+                  "image": "/images/programs/prog-architecture.jpg",
+                  "alt": "Architecture students building a wooden scale model in a sunlit studio"
+                },
+                {
+                  "id": "prog-clinical-psychology",
+                  "title": "B.A. Clinical Psychology",
+                  "level": "Undergraduate",
+                  "duration": "3 Years",
+                  "affiliation": "Meridian Higher Education Council (MHEC)",
+                  "eligibility": "High School Diploma in Any Stream",
+                  "description": "Study human development, counseling ethics, and community mental health through supervised observation and case seminars.",
+                  "overview": "Students learn psychological assessment principles, active listening, and research design in small discussion groups, preparing for graduate clinical training or community support roles.",
+                  "highlights": [
+                    "Small-group case formulation seminars",
+                    "Supervised community outreach observation hours",
+                    "Individual senior thesis guided by clinical faculty"
+                  ],
+                  "careers": [
+                    "Community Mental Health Coordinator",
+                    "School Guidance Associate",
+                    "Behavioral Research Assistant",
+                    "Human Services Caseworker"
+                  ],
+                  "image": "/images/programs/prog-psychology.jpg",
+                  "alt": "Psychology students in thoughtful seminar discussion with books and plants"
+                },
+                {
+                  "id": "prog-journalism-media",
+                  "title": "B.A. Journalism & Media",
+                  "level": "Undergraduate",
+                  "duration": "3 Years",
+                  "affiliation": "Civic Health & Care Management Alliance (CHCMA)",
+                  "eligibility": "High School Diploma + Writing Sample",
+                  "description": "Practice investigative reporting, audio storytelling, and photojournalism in our campus newsroom and broadcast studio.",
+                  "overview": "Built around real deadlines and editorial critique, this program trains reporters who verify facts, interview with empathy, and produce print, audio, and documentary stories.",
+                  "highlights": [
+                    "Weekly campus newspaper and radio broadcast shifts",
+                    "Line-by-line editing workshops with working journalists",
+                    "16-week regional newsroom or documentary internship"
+                  ],
+                  "careers": [
+                    "Staff Reporter & Feature Writer",
+                    "Audio & Radio Producer",
+                    "Documentary Researcher",
+                    "Editorial & Communications Lead"
+                  ],
+                  "image": "/images/programs/prog-journalism.jpg",
+                  "alt": "College broadcast and journalism studio with microphones and mixing console"
+                },
+                {
+                  "id": "prog-healthcare-management",
+                  "title": "PGD Healthcare Management",
+                  "level": "Postgraduate Diploma",
+                  "duration": "2 Years",
+                  "affiliation": "Civic Health & Care Management Alliance (CHCMA)",
+                  "eligibility": "Bachelor Degree in Science, Commerce, or Allied Health",
+                  "description": "Lead clinic operations, patient scheduling, and community hospital administration with calm, people-first systems.",
+                  "overview": "Designed for graduates entering hospital and clinic administration, the diploma blends healthcare budgeting, patient safety standards, and 16 weeks of hospital shadowing.",
+                  "highlights": [
+                    "Real clinic workflow and patient-flow audits",
+                    "Hospital budgeting and medical ethics seminars",
+                    "Direct placement support with regional care networks"
+                  ],
+                  "careers": [
+                    "Clinic Operations Manager",
+                    "Hospital Patient Services Lead",
+                    "Health Program Coordinator",
+                    "Quality & Compliance Officer"
+                  ],
+                  "image": "/images/programs/prog-healthcare.jpg",
+                  "alt": "Healthcare management and clinical trainees collaborating during practice"
+                },
+                {
+                  "id": "prog-modern-commerce-taxation",
+                  "title": "B.Com. Modern Commerce & Taxation",
+                  "level": "Undergraduate",
+                  "duration": "3 Years",
+                  "affiliation": "Atlantic Board of Commerce & Taxation (ABCT)",
+                  "eligibility": "High School Diploma with Commerce or Mathematics",
+                  "description": "Master financial accounting, municipal taxation, and small-business advisory through live bookkeeping clinics.",
+                  "overview": "Students go beyond textbook ledgers by running supervised community tax-prep clinics and auditing real small-business financial statements under faculty review.",
+                  "highlights": [
+                    "Spring community tax-clinic practicum",
+                    "Case-based corporate and partnership accounting",
+                    "Preparation for chartered and public accounting tracks"
+                  ],
+                  "careers": [
+                    "Junior Tax Associate",
+                    "Audit & Assurance Analyst",
+                    "Small-Business Financial Advisor",
+                    "Corporate Treasury Coordinator"
+                  ],
+                  "image": "/images/programs/prog-commerce.jpg",
+                  "alt": "Clean sunlit commerce classroom with study tables and seating"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "EducationTestimonials": {
+              "eyebrow": "Student Testimonials",
+              "titleWhite": "What Our Students &",
+              "titleAccent": "Graduates Say",
+              "subtitle": "Honest reflections from current students and recent alumni on seminar life, faculty support, and stepping into their first roles.",
+              "prevLabel": "Previous student story",
+              "nextLabel": "Next student story",
+              "items": [
+                {
+                  "id": "test-1",
+                  "name": "Hannah Alvarez",
+                  "program": "B.Sc. Applied Data & Economics",
+                  "graduationYear": "Class of 2025",
+                  "highlight": "Now Economic Analyst at CivicWorks",
+                  "quote": "In my first semester I was nervous about econometrics. Prof. Okafor stayed after class twice a week with four of us until the concepts clicked. That personal attention changed everything for me."
+                },
+                {
+                  "id": "test-2",
+                  "name": "Liam Gallagher",
+                  "program": "B.Des. Sustainable Architecture",
+                  "graduationYear": "Class of 2024",
+                  "highlight": "Now Junior Designer at Timberline Studio",
+                  "quote": "Having my own studio desk from day one and building real timber joints in the workshop meant my portfolio had tangible craft—not just glossy renders—when I interviewed."
+                },
+                {
+                  "id": "test-3",
+                  "name": "Priya Subramanian",
+                  "program": "PGD Healthcare Management",
+                  "graduationYear": "Class of 2025",
+                  "highlight": "Now Clinic Coordinator at Mercy Care",
+                  "quote": "The sixteen-week clinic rotation taught me how reception, nursing schedules, and billing actually fit together. I stepped into my full-time job feeling calm and prepared."
+                },
+                {
+                  "id": "test-4",
+                  "name": "Marcus Boateng",
+                  "program": "B.A. Journalism & Media",
+                  "graduationYear": "Class of 2024",
+                  "highlight": "Now Radio Producer at Metro Civic FM",
+                  "quote": "Our editors never let us hide behind vague writing. Every Friday feedback session sharpened my interviewing and taught me how to tell community stories with care."
+                },
+                {
+                  "id": "test-5",
+                  "name": "Sofia Lindqvist",
+                  "program": "B.A. Clinical Psychology",
+                  "graduationYear": "Class of 2025",
+                  "highlight": "Accepted to M.Sc. Counseling Psychology",
+                  "quote": "My senior thesis advisor read every draft thoughtfully and helped me prepare my graduate applications without stress. Beacon Scholars truly feels like a community."
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "EducationWhyChooseUs": {
+              "eyebrow": "Why Choose Us",
+              "titleWhite": "Thoughtful Teaching,",
+              "titleAccent": "Steady Outcomes",
+              "tagline": "Parents and students choose Beacon Scholars because every class is small, every workshop is practical, and career guidance starts in semester one.",
+              "bullets": [
+                "Maximum 18 students per seminar table",
+                "Dedicated faculty mentor assigned on day one",
+                "Transparent tuition with merit and need-based aid",
+                "Supervised internships built into every degree"
+              ],
+              "centerImage": "/images/campus/about-seminar.jpg",
+              "centerImageAlt": "Students and faculty mentor collaborating around a seminar table",
+              "features": [
+                {
+                  "id": "why-1",
+                  "icon": "instructors",
+                  "title": "Practicing Mentors",
+                  "description": "Learn from economists, architects, editors, and clinicians who bring real field experience into weekly seminars."
+                },
+                {
+                  "id": "why-2",
+                  "icon": "styles",
+                  "title": "Workshop-First Learning",
+                  "description": "Half of your weekly timetable takes place in studios, clinics, tax labs, and newsrooms rather than passive lectures."
+                },
+                {
+                  "id": "why-3",
+                  "icon": "batches",
+                  "title": "18-Seat Cohorts",
+                  "description": "Small cohorts ensure every student speaks in class, receives detailed written feedback, and never slips through the cracks."
+                },
+                {
+                  "id": "why-4",
+                  "icon": "supportive",
+                  "title": "Honest Career Guidance",
+                  "description": "Our placement advisors help you build a genuine portfolio, practice interviews, and connect with vetted employers."
+                }
+              ]
+            }
+          }
+        },
+        "Counter": {
+          "variants": {
+            "EducationCounter": {
+              "stats": [
+                {
+                  "id": "cnt-1",
+                  "icon": "students",
+                  "value": "1,450+",
+                  "label": "Graduates Working in Field"
+                },
+                {
+                  "id": "cnt-2",
+                  "icon": "instructors",
+                  "value": "38",
+                  "label": "Full-Time Faculty Mentors"
+                },
+                {
+                  "id": "cnt-3",
+                  "icon": "years",
+                  "value": "18 Years",
+                  "label": "Teaching Excellence"
+                },
+                {
+                  "id": "cnt-4",
+                  "icon": "awards",
+                  "value": "94%",
+                  "label": "6-Month Placement Rate"
+                }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "EducationTeam": {
+              "eyebrow": "Faculty & Mentors",
+              "titleWhite": "Teachers Who Take Time to",
+              "titleAccent": "Know Your Work",
+              "subtitle": "Meet the department chairs and studio directors who lead seminars, advise student theses, and host weekly office hours.",
+              "ctaLabel": "Meet All Faculty",
+              "ctaHref": "/faculty",
+              "detailLinkLabel": "View Profile",
+              "members": [
+                {
+                  "id": "faculty-claire-bennett",
+                  "name": "Dr. Claire Bennett",
+                  "role": "Dean of Humanities & Psychology",
+                  "qualification": "Ph.D. Clinical Psychology",
+                  "department": "Psychology & Student Wellbeing",
+                  "experience": "16 Years Teaching & Practice",
+                  "image": "/images/faculty/faculty-claire-bennett.jpg",
+                  "alt": "Portrait of Dr. Claire Bennett",
+                  "bio": "Dr. Bennett spent a decade in community mental health clinics before joining Beacon Scholars to build a warm, ethics-grounded undergraduate psychology program.",
+                  "officeHours": "Tuesdays & Thursdays, 2:00 PM – 4:30 PM",
+                  "email": "info@xyz.com",
+                  "researchInterests": [
+                    "Adolescent resilience and academic transition",
+                    "Community-based peer counseling models",
+                    "Qualitative narrative interviewing"
+                  ],
+                  "coursesTaught": [
+                    "Foundations of Clinical Psychology",
+                    "Counseling Ethics & Active Listening",
+                    "Senior Research Colloquium"
+                  ]
+                },
+                {
+                  "id": "faculty-david-okafor",
+                  "name": "Prof. David Okafor",
+                  "role": "Chair of Applied Economics",
+                  "qualification": "M.Phil. Development Economics",
+                  "department": "Applied Data & Economics",
+                  "experience": "14 Years Policy & Teaching",
+                  "image": "/images/faculty/faculty-david-okafor.jpg",
+                  "alt": "Portrait of Prof. David Okafor",
+                  "bio": "Prof. Okafor previously advised municipal housing boards on affordability and brings real civic spreadsheets and policy debates into every undergraduate seminar.",
+                  "officeHours": "Mondays & Wednesdays, 1:30 PM – 4:00 PM",
+                  "email": "info@xyz.com",
+                  "researchInterests": [
+                    "Urban housing economics and transit access",
+                    "Small-business credit in regional towns",
+                    "Applied household survey methods"
+                  ],
+                  "coursesTaught": [
+                    "Microeconomic Policy & Markets",
+                    "Applied Statistical Reasoning",
+                    "Municipal Finance Workshop"
+                  ]
+                },
+                {
+                  "id": "faculty-meera-kulkarni",
+                  "name": "Dr. Meera Kulkarni",
+                  "role": "Lead Mentor, Healthcare & Commerce",
+                  "qualification": "Ph.D. Health Systems Management",
+                  "department": "Healthcare & Commerce",
+                  "experience": "12 Years Hospital & Academic Leadership",
+                  "image": "/images/faculty/faculty-meera-kulkarni.jpg",
+                  "alt": "Portrait of Dr. Meera Kulkarni",
+                  "bio": "Dr. Kulkarni designs our clinic-rotation partnerships and teaches healthcare operations, ensuring students graduate ready for the human realities of care administration.",
+                  "officeHours": "Wednesdays & Fridays, 11:00 AM – 1:30 PM",
+                  "email": "info@xyz.com",
+                  "researchInterests": [
+                    "Outpatient clinic scheduling and wait-time reduction",
+                    "Nonprofit hospital financial stewardship",
+                    "Preventive community health programs"
+                  ],
+                  "coursesTaught": [
+                    "Clinic Operations & Patient Flow",
+                    "Healthcare Budgeting & Stewardship",
+                    "Taxation & Nonprofit Accounting"
+                  ]
+                },
+                {
+                  "id": "faculty-thomas-reid",
+                  "name": "Prof. Thomas Reid",
+                  "role": "Director of Studio & Architecture",
+                  "qualification": "M.Arch. Sustainable Design",
+                  "department": "Sustainable Architecture & Media",
+                  "experience": "19 Years Studio Practice",
+                  "image": "/images/faculty/faculty-thomas-reid.jpg",
+                  "alt": "Portrait of Prof. Thomas Reid",
+                  "bio": "A practicing timber architect for nearly two decades, Prof. Reid leads first-year drafting studios and guides students through real site visits and model making.",
+                  "officeHours": "Mondays & Thursdays, 3:00 PM – 5:30 PM",
+                  "email": "info@xyz.com",
+                  "researchInterests": [
+                    "Passive solar daylighting in northern climates",
+                    "Mass timber joinery for civic buildings",
+                    "Adaptive reuse of historic brick warehouses"
+                  ],
+                  "coursesTaught": [
+                    "Architectural Studio I: Site & Daylight",
+                    "Sustainable Materials & Timber Craft",
+                    "Senior Design Thesis Jury"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "VideoShowcase": {
+          "variants": {
+            "EducationVideoShowcase": {
+              "eyebrow": "Campus Video Tour",
+              "titleWhite": "Step Inside Our",
+              "titleAccent": "Courtyard & Studios",
+              "posterImage": "/images/campus/video-tour-thumb.jpg",
+              "posterAlt": "Elevated view of Beacon Scholars campus courtyard, walkways, and green lawns",
+              "videoUrl": "https://www.youtube.com/embed/UGXX81J7nks?autoplay=1",
+              "modalTitle": "Beacon Scholars Campus Walkthrough",
+              "playLabel": "Watch Campus Tour",
+              "closeLabel": "Close video tour"
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "EducationGallery": {
+              "eyebrow": "Campus Gallery",
+              "titleWhite": "Everyday Moments Across",
+              "titleAccent": "Beacon Scholars",
+              "subtitle": "Click any photograph to open the full gallery viewer and browse life inside our libraries, studios, and courtyards.",
+              "prevLabel": "Previous photo",
+              "nextLabel": "Next photo",
+              "closeLabel": "Close gallery lightbox",
+              "items": [
+                {
+                  "id": "gal-1",
+                  "image": "/images/gallery/gallery-library.jpg",
+                  "alt": "Students reading and studying in the Beacon Scholars library hall",
+                  "caption": "Quiet morning study hours in the Main Reading Room",
+                  "category": "Library"
+                },
+                {
+                  "id": "gal-2",
+                  "image": "/images/gallery/gallery-workshop.jpg",
+                  "alt": "Students conducting hands-on laboratory experiments at wooden benches",
+                  "caption": "Practical materials and environmental testing workshop",
+                  "category": "Workshops"
+                },
+                {
+                  "id": "gal-3",
+                  "image": "/images/gallery/gallery-courtyard.jpg",
+                  "alt": "Green campus courtyard lined with shade trees and brick pathways",
+                  "caption": "The central oak courtyard between afternoon seminars",
+                  "category": "Campus"
+                },
+                {
+                  "id": "gal-4",
+                  "image": "/images/gallery/gallery-graduation.jpg",
+                  "alt": "Graduating students tossing caps in celebration with family and faculty",
+                  "caption": "Annual Convocation celebration with families and mentors",
+                  "category": "Convocation"
+                },
+                {
+                  "id": "gal-5",
+                  "image": "/images/gallery/gallery-studio.jpg",
+                  "alt": "Design and media students collaborating in the sunlit studio",
+                  "caption": "Afternoon studio critique and portfolio preparation",
+                  "category": "Studios"
+                },
+                {
+                  "id": "gal-6",
+                  "image": "/images/gallery/gallery-cafeteria.jpg",
+                  "alt": "Students sharing coffee and reviewing notes in the campus cafe",
+                  "caption": "Student discussions at the Commons Coffee Bar",
+                  "category": "Student Life"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "EducationFaq": {
+              "eyebrow": "Frequently Asked Questions (FAQ)",
+              "titleWhite": "Clear Answers for",
+              "titleAccent": "Students & Parents",
+              "subtitle": "Straightforward details about class sizes, accreditation, scholarships, and how to visit campus.",
+              "image": "/images/campus/counseling-session.jpg",
+              "imageAlt": "Academic advisor talking with a prospective student and parent",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "How large are classes at Beacon Scholars?",
+                  "answer": "Every seminar and studio workshop is capped at 18 students. Even first-year foundational courses are taught in small roundtable sections so your professors know your work directly."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "Are degrees recognized for postgraduate study and employers?",
+                  "answer": "Yes. Our programs are accredited by the Meridian Higher Education Council (MHEC), National Guild of Architecture & Design (NGAD), Atlantic Board of Commerce & Taxation (ABCT), and CHCMA."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Can parents join the admissions counseling meeting?",
+                  "answer": "We welcome parents and guardians to every campus tour and advising session. We walk through tuition, scholarship eligibility, housing, and career paths openly together."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "What scholarships or tuition support are available?",
+                  "answer": "Over 35% of incoming students receive merit awards, community-service grants, or need-based tuition reductions. You are automatically considered when you submit your application."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "Is on-campus student housing available for first-year students?",
+                  "answer": "Yes. Our Oakwood and Cedar residence halls offer furnished single and twin rooms, quiet study lounges, and a full meal plan just a four-minute walk from the main quad."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "EducationContact": {
+              "eyebrow": "Contact Admissions",
+              "titleWhite": "Plan Your Next",
+              "titleAccent": "Academic Step",
+              "titleEnd": "With Us",
+              "image": "/images/campus/counseling-session.jpg",
+              "imageAlt": "Beacon Scholars admissions counselor welcoming a student and parent",
+              "namePlaceholder": "Full Name",
+              "phonePlaceholder": "Phone Number",
+              "emailPlaceholder": "Email Address",
+              "subjectPlaceholder": "Program of Interest (e.g., Applied Economics)",
+              "messagePlaceholder": "Tell us about your academic background or questions...",
+              "submitLabel": "Request Admissions Callback",
+              "successMessage": "Thank you! An admissions advisor will reach out within one business day.",
+              "errorMessage": "Please fill in your name, email address, and message before submitting."
+            }
+          }
+        },
+        "AboutPage": {
+          "variants": {
+            "EducationAboutPage": {
+              "banner": {
+                "eyebrow": "Our Institution",
+                "title": "About",
+                "titleAccent": "Beacon Scholars",
+                "subtitle": "An independent, mentored college built around small seminars, honest advising, and practical community craft.",
+                "paths": [
+                  {
+                    "id": "ab-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ab-cur",
+                    "label": "About Us"
+                  }
+                ]
+              },
+              "missionVision": [
+                {
+                  "id": "mv-mission",
+                  "title": "Our Mission",
+                  "description": "To give every student close faculty mentorship, real studio and field practice, and a supportive learning community that prepares them for durable, meaningful careers.",
+                  "points": [
+                    "18-seat seminar cap across all departments",
+                    "Written feedback on every major assignment",
+                    "Paid and supervised final-year internships"
+                  ]
+                },
+                {
+                  "id": "mv-vision",
+                  "title": "Our Vision",
+                  "description": "A regional model of higher education where students graduate without feeling anonymous—equipped with tested craft, civic responsibility, and lifelong curiosity.",
+                  "points": [
+                    "Open-door faculty office hours four days a week",
+                    "Transparent tuition with zero hidden lab fees",
+                    "Active alumni mentoring for every graduating class"
+                  ]
+                }
+              ],
+              "valuesTitle": "What Guides Every Semester",
+              "valuesSubtitle": "Four commitments our faculty and staff uphold across every program.",
+              "values": [
+                {
+                  "id": "val-1",
+                  "title": "Personal Attention",
+                  "description": "Faculty advisors meet one-on-one with advisees three times per term to review progress and wellbeing."
+                },
+                {
+                  "id": "val-2",
+                  "title": "Craft Over Hype",
+                  "description": "We teach timeless analytical, studio, and communication skills rather than chasing short-lived trends."
+                },
+                {
+                  "id": "val-3",
+                  "title": "Community Connection",
+                  "description": "Students apply classroom theory to real neighborhood clinics, local businesses, and civic projects."
+                },
+                {
+                  "id": "val-4",
+                  "title": "Honest Advising",
+                  "description": "We give families clear, realistic guidance on program fit, workload, and career outcomes."
+                }
+              ]
+            }
+          }
+        },
+        "AffiliationsPage": {
+          "variants": {
+            "EducationAffiliationsPage": {
+              "banner": {
+                "eyebrow": "Academic Recognition",
+                "title": "Affiliations &",
+                "titleAccent": "Partner Boards",
+                "subtitle": "Independent councils and professional guilds that audit our syllabi, studio facilities, and graduating standards.",
+                "paths": [
+                  {
+                    "id": "af-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "af-cur",
+                    "label": "Affiliations"
+                  }
+                ]
+              },
+              "verificationTitle": "How Our Accreditation Protects Students",
+              "verificationSubtitle": "Every degree and diploma awarded by Beacon Scholars undergoes external review.",
+              "verificationPoints": [
+                "Annual curriculum moderation by external university examiners",
+                "Verified credit transfer agreements for postgraduate admission",
+                "Employer-audited practicum hours and studio safety benchmarks",
+                "Publicly verifiable institution charter codes for all four boards"
+              ],
+              "backToAffiliationsLabel": "Back to All Affiliations",
+              "benefitsTitle": "Student Benefits & Recognition",
+              "establishedLabel": "Established",
+              "codeLabel": "Charter Code",
+              "categoryLabel": "Scope",
+              "applyCtaLabel": "Apply Under This Board",
+              "applyCtaHref": "/admissions",
+              "notFoundTitle": "Partner Board Not Found",
+              "notFoundSubtitle": "The requested accreditation board could not be located. Please view our active partner councils below."
+            }
+          }
+        },
+        "ProgramsPage": {
+          "variants": {
+            "EducationProgramsPage": {
+              "banner": {
+                "eyebrow": "Curriculum Directory",
+                "title": "Academic",
+                "titleAccent": "Programs",
+                "subtitle": "Explore our undergraduate degrees and postgraduate diplomas designed around small seminars and practical workshops.",
+                "paths": [
+                  {
+                    "id": "pr-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "pr-cur",
+                    "label": "Programs"
+                  }
+                ]
+              },
+              "filterAllLabel": "All Programs",
+              "applyButtonLabel": "Apply for This Program",
+              "backToProgramsLabel": "Back to All Programs",
+              "affiliationLabel": "Accrediting Board",
+              "durationLabel": "Program Duration",
+              "eligibilityLabel": "Entry Eligibility",
+              "highlightsTitle": "Program Highlights",
+              "careersTitle": "Graduate Career Paths",
+              "notFoundTitle": "Program Not Found",
+              "notFoundSubtitle": "We could not find the requested program. Browse all active degrees and diplomas below."
+            }
+          }
+        },
+        "FacultyPage": {
+          "variants": {
+            "EducationFacultyPage": {
+              "banner": {
+                "eyebrow": "Teaching Community",
+                "title": "Faculty &",
+                "titleAccent": "Mentors",
+                "subtitle": "Dedicated scholars and practitioners who lead seminars, supervise studios, and mentor students individually.",
+                "paths": [
+                  {
+                    "id": "fa-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "fa-cur",
+                    "label": "Faculty"
+                  }
+                ]
+              },
+              "backToFacultyLabel": "Back to Faculty Directory",
+              "departmentLabel": "Department",
+              "experienceLabel": "Experience",
+              "officeHoursLabel": "Student Office Hours",
+              "emailLabel": "Contact Email",
+              "researchTitle": "Research & Teaching Focus",
+              "coursesTitle": "Courses Taught",
+              "contactCtaLabel": "Schedule an Advising Chat",
+              "contactCtaHref": "/contact",
+              "notFoundTitle": "Faculty Member Not Found",
+              "notFoundSubtitle": "The requested faculty profile was not found. Return to the full directory to meet our mentors."
+            }
+          }
+        },
+        "CampusPage": {
+          "variants": {
+            "EducationCampusPage": {
+              "banner": {
+                "eyebrow": "Our Grounds",
+                "title": "Campus &",
+                "titleAccent": "Facilities",
+                "subtitle": "Sunlit seminar rooms, timber and daylighting studios, a quiet reading library, and welcoming student commons.",
+                "paths": [
+                  {
+                    "id": "ca-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ca-cur",
+                    "label": "Campus Life"
+                  }
+                ]
+              },
+              "facilitiesTitle": "Built for Focused Study & Community",
+              "facilitiesSubtitle": "Every space on our walkable quad is designed to support conversation, craft, and calm daily routines.",
+              "facilities": [
+                {
+                  "id": "fac-1",
+                  "title": "18-Seat Seminar Rooms",
+                  "description": "Natural-light rooms arranged around solid oak tables so discussions feel collaborative rather than tiered."
+                },
+                {
+                  "id": "fac-2",
+                  "title": "Architecture & Craft Studios",
+                  "description": "Individual drafting stations, model-making benches, and material libraries open until 10:00 PM daily."
+                },
+                {
+                  "id": "fac-3",
+                  "title": "Campus Broadcast & Print Newsroom",
+                  "description": "Sound-treated audio booths, editing suites, and editorial desks for Journalism & Media cohorts."
+                },
+                {
+                  "id": "fac-4",
+                  "title": "Oakwood Reading Library",
+                  "description": "42,000 print volumes, archival journals, quiet carrels, and librarians available for research consultations."
+                }
+              ]
+            }
+          }
+        },
+        "AdmissionsPage": {
+          "variants": {
+            "EducationAdmissionsPage": {
+              "banner": {
+                "eyebrow": "Fall & Spring Intake",
+                "title": "Admissions",
+                "titleAccent": "Guide",
+                "subtitle": "A clear, transparent four-step application process with personal advising and merit scholarships.",
+                "paths": [
+                  {
+                    "id": "ad-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ad-cur",
+                    "label": "Admissions"
+                  }
+                ]
+              },
+              "stepsEyebrow": "How to Apply",
+              "stepsTitle": "Four Simple",
+              "stepsTitleAccent": "Steps",
+              "steps": [
+                {
+                  "id": "ad-s1",
+                  "stepNumber": "Step 01",
+                  "title": "Book an Advising Call",
+                  "description": "Speak with an admissions counselor—alone or with your parents—to review your interests and eligibility."
+                },
+                {
+                  "id": "ad-s2",
+                  "stepNumber": "Step 02",
+                  "title": "Submit Academic Records",
+                  "description": "Share your high school transcripts or degree certificates along with a short personal statement."
+                },
+                {
+                  "id": "ad-s3",
+                  "stepNumber": "Step 03",
+                  "title": "Faculty Conversation",
+                  "description": "Join a relaxed 20-minute conversation with a department mentor (plus portfolio review for Architecture)."
+                },
+                {
+                  "id": "ad-s4",
+                  "stepNumber": "Step 04",
+                  "title": "Offer & Scholarship Letter",
+                  "description": "Receive your admission decision and scholarship award package within seven working days."
+                }
+              ],
+              "scholarshipsEyebrow": "Tuition Support",
+              "scholarshipsTitle": "Merit & Need-Based",
+              "scholarshipsTitleAccent": "Scholarships",
+              "scholarships": [
+                {
+                  "id": "sch-1",
+                  "title": "Founders Academic Merit Award",
+                  "criteria": "Top 15% incoming academic record and strong faculty conversation",
+                  "benefit": "Up to 40% Annual Tuition Waiver"
+                },
+                {
+                  "id": "sch-2",
+                  "title": "Community Service & Craft Grant",
+                  "criteria": "Demonstrated civic volunteering, journalism, or studio leadership",
+                  "benefit": "25% Annual Tuition Reduction"
+                },
+                {
+                  "id": "sch-3",
+                  "title": "Beacon Family Need Bursary",
+                  "criteria": "Household financial assessment submitted during admissions",
+                  "benefit": "20% to 50% Sliding-Scale Support"
+                }
+              ]
+            }
+          }
+        },
+        "ContactPage": {
+          "variants": {
+            "EducationContactPage": {
+              "banner": {
+                "eyebrow": "Get in Touch",
+                "title": "Contact",
+                "titleAccent": "Admissions",
+                "subtitle": "Visit our campus at 123 Main St, New York, call our advisors, or send us a question below.",
+                "paths": [
+                  {
+                    "id": "co-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "co-cur",
+                    "label": "Contact"
+                  }
+                ]
+              },
+              "officeHoursTitle": "Campus Visiting Hours",
+              "officeHours": "Monday – Saturday, 9:00 AM to 5:30 PM",
+              "helplineTitle": "Parent & Student Desk",
+              "helplineNote": "Walk-in campus tours are welcome every weekday morning, or call ahead to reserve a meeting with a faculty chair."
+            }
+          }
+        },
+        "PlacementsPage": {
+          "variants": {
+            "EducationPlacementsPage": {
+              "banner": {
+                "eyebrow": "Career Outcomes",
+                "title": "Placements &",
+                "titleAccent": "Internships",
+                "subtitle": "Practical career preparation from semester one, connecting graduates with regional employers, studios, clinics, and newsrooms.",
+                "paths": [
+                  {
+                    "id": "pl-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "pl-cur",
+                    "label": "Placements"
+                  }
+                ]
+              },
+              "stats": [
+                {
+                  "id": "pls-1",
+                  "value": "94%",
+                  "label": "Employed or in Grad School within 6 Months"
+                },
+                {
+                  "id": "pls-2",
+                  "value": "110+",
+                  "label": "Active Regional Internship Partners"
+                },
+                {
+                  "id": "pls-3",
+                  "value": "100%",
+                  "label": "Students Completing Supervised Fieldwork"
+                }
+              ],
+              "recruiterTitle": "Where Our Graduates Work",
+              "recruiterSubtitle": "Representative organizations that regularly host Beacon Scholars interns and hire our graduating cohorts.",
+              "recruiters": [
+                "CivicWorks Policy Group",
+                "Timberline Architecture Studio",
+                "Mercy Community Care Network",
+                "Metro Civic Radio & Press",
+                "Harborview Accounting LLP",
+                "Greenfield Urban Planning",
+                "Northside Family Counseling",
+                "Atlantic Tax & Advisory"
+              ],
+              "programs": [
+                {
+                  "id": "plc-1",
+                  "badge": "Year 1 – 2",
+                  "title": "Portfolio & Writing Clinics",
+                  "description": "Students assemble polished work samples—policy memos, studio drawings, or clinical case reflections—reviewed by career advisors.",
+                  "meta": "Mandatory across all cohorts"
+                },
+                {
+                  "id": "plc-2",
+                  "badge": "Year 3 – 4",
+                  "title": "Supervised Field Internships",
+                  "description": "12 to 16 weeks embedded in a partner firm, hospital, or newsroom with bi-weekly check-ins from faculty.",
+                  "meta": "Credit-bearing practicum"
+                },
+                {
+                  "id": "plc-3",
+                  "badge": "Final Term",
+                  "title": "Mock Interviews & Employer Days",
+                  "description": "On-campus portfolio reviews and structured interviews hosted directly with hiring managers.",
+                  "meta": "Hosted every April"
+                }
+              ],
+              "ctaTitle": "Want to review placement reports by department?",
+              "ctaSubtitle": "Request our full annual graduate outcomes summary from the admissions office.",
+              "ctaLabel": "Talk With Career Advising",
+              "ctaHref": "/contact"
+            }
+          }
+        },
+        "ScholarshipsPage": {
+          "variants": {
+            "EducationScholarshipsPage": {
+              "banner": {
+                "eyebrow": "Financial Aid",
+                "title": "Scholarships &",
+                "titleAccent": "Bursaries",
+                "subtitle": "Merit awards, community grants, and transparent need-based support so talented students can study without undue burden.",
+                "paths": [
+                  {
+                    "id": "sc-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "sc-cur",
+                    "label": "Scholarships"
+                  }
+                ]
+              },
+              "introTitle": "Simple, Transparent Tuition Support",
+              "introText": "Every applicant is automatically reviewed for merit scholarships when they apply. Need-based bursaries require only a single household summary form.",
+              "tiers": [
+                {
+                  "id": "tier-1",
+                  "name": "Founders Academic Merit Award",
+                  "award": "Up to 40% Tuition Waiver",
+                  "eligibility": "Strong high school record and standout faculty interview",
+                  "deadline": "Priority Review: March 31"
+                },
+                {
+                  "id": "tier-2",
+                  "name": "Community Craft & Leadership Grant",
+                  "award": "25% Tuition Reduction",
+                  "eligibility": "Active community volunteering, local journalism, or design portfolio",
+                  "deadline": "Rolling through May 15"
+                },
+                {
+                  "id": "tier-3",
+                  "name": "Beacon Family Need Bursary",
+                  "award": "20% – 50% Sliding-Scale Aid",
+                  "eligibility": "Verified family income assessment for full-time students",
+                  "deadline": "Reviewed alongside admission"
+                }
+              ],
+              "processTitle": "How to Apply for Aid",
+              "processSteps": [
+                "Submit your standard program application before the priority deadline.",
+                "Check the scholarship consideration box—no separate merit essay is needed.",
+                "If applying for the Family Need Bursary, upload the one-page household summary.",
+                "Receive your combined admission and financial aid letter within seven business days."
+              ],
+              "ctaLabel": "Start Your Application",
+              "ctaHref": "/admissions"
+            }
+          }
+        },
+        "ExaminationsPage": {
+          "variants": {
+            "EducationExaminationsPage": {
+              "banner": {
+                "eyebrow": "Academic Calendar",
+                "title": "Examinations &",
+                "titleAccent": "Assessment",
+                "subtitle": "Fair, continuous assessment combining seminar papers, studio juries, practical labs, and end-of-term exams.",
+                "paths": [
+                  {
+                    "id": "ex-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ex-cur",
+                    "label": "Examinations"
+                  }
+                ]
+              },
+              "scheduleTitle": "2026–2027 Assessment Windows",
+              "scheduleSubtitle": "Beacon Scholars balances continuous coursework (60%) with end-of-semester evaluations (40%).",
+              "terms": [
+                {
+                  "id": "ex-t1",
+                  "badge": "Autumn Term",
+                  "title": "Mid-Term Reviews & Studio Pin-Ups",
+                  "description": "Written progress critiques and preliminary studio jury feedback across all departments.",
+                  "meta": "October 19 – October 24, 2026"
+                },
+                {
+                  "id": "ex-t2",
+                  "badge": "Autumn Term",
+                  "title": "Winter Semester Examinations",
+                  "description": "Final written exams, economic modeling defenses, and seminar paper submissions.",
+                  "meta": "December 7 – December 18, 2026"
+                },
+                {
+                  "id": "ex-t3",
+                  "badge": "Spring Term",
+                  "title": "Annual Juries & Capstone Defense",
+                  "description": "External examiner moderation, thesis presentations, and final degree clearance.",
+                  "meta": "May 3 – May 14, 2027"
+                }
+              ],
+              "policies": [
+                {
+                  "id": "ex-p1",
+                  "heading": "Grading & External Moderation",
+                  "body": "All final-year theses and core examinations are double-marked by internal faculty and external examiners appointed by our partner councils.",
+                  "bullets": [
+                    "Grades published within 14 days of final exam",
+                    "Formal re-evaluation and script review window open for 10 days",
+                    "Clear GPA transcripts issued digitally and in print"
+                  ]
+                },
+                {
+                  "id": "ex-p2",
+                  "heading": "Reasonable Accommodations",
+                  "body": "Students with documented learning or medical needs receive quiet testing rooms, extended time, or alternative oral assessments coordinated through Student Support.",
+                  "bullets": [
+                    "Register accommodations at the start of each semester",
+                    "Confidential coordination with course instructors",
+                    "Make-up exam slots for verified medical emergencies"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "NoticesPage": {
+          "variants": {
+            "EducationNoticesPage": {
+              "banner": {
+                "eyebrow": "Campus Bulletin",
+                "title": "Academic",
+                "titleAccent": "Notices",
+                "subtitle": "Official announcements on admissions deadlines, scholarship windows, library hours, and semester schedules.",
+                "paths": [
+                  {
+                    "id": "no-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "no-cur",
+                    "label": "Notices"
+                  }
+                ]
+              },
+              "notices": [
+                {
+                  "id": "not-1",
+                  "date": "December 5, 2026",
+                  "category": "Admissions",
+                  "title": "Spring 2027 Early Advising & Campus Tour Dates Open",
+                  "summary": "Prospective students and parents may now book weekday morning tours and one-on-one faculty chats for the upcoming intake.",
+                  "urgent": true
+                },
+                {
+                  "id": "not-2",
+                  "date": "November 28, 2026",
+                  "category": "Scholarships",
+                  "title": "Founders Merit Award Priority Review Deadline Approaching",
+                  "summary": "Complete applications received before March 31 receive priority consideration for up to 40% tuition support.",
+                  "urgent": false
+                },
+                {
+                  "id": "not-3",
+                  "date": "November 19, 2026",
+                  "category": "Examinations",
+                  "title": "Winter Term Examination Seating & Studio Jury Schedule",
+                  "summary": "Final room assignments and studio critique slots have been posted to student portals and the Registrar notice board.",
+                  "urgent": false
+                },
+                {
+                  "id": "not-4",
+                  "date": "November 10, 2026",
+                  "category": "Library",
+                  "title": "Extended Library Reading Hours During Exam Weeks",
+                  "summary": "The Oakwood Reading Library will remain open until 11:00 PM Monday through Saturday throughout December.",
+                  "urgent": false
+                }
+              ]
+            }
+          }
+        },
+        "EventsPage": {
+          "variants": {
+            "EducationEventsPage": {
+              "banner": {
+                "eyebrow": "Student & Public Calendar",
+                "title": "Events &",
+                "titleAccent": "Workshops",
+                "subtitle": "Open house mornings, guest lectures, student gallery nights, and club gatherings across the academic year.",
+                "paths": [
+                  {
+                    "id": "ev-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ev-cur",
+                    "label": "Events"
+                  }
+                ]
+              },
+              "upcomingTitle": "Upcoming Campus Gatherings",
+              "events": [
+                {
+                  "id": "evt-1",
+                  "date": "January 16, 2027",
+                  "time": "10:00 AM – 1:00 PM",
+                  "location": "Main Oak Courtyard & Seminar Hall",
+                  "category": "Open House",
+                  "title": "Winter Campus Open House for Students & Parents",
+                  "description": "Tour our studios, sit in on a sample 30-minute seminar with Dr. Bennett, and meet current students over lunch."
+                },
+                {
+                  "id": "evt-2",
+                  "date": "February 4, 2027",
+                  "time": "4:30 PM – 6:30 PM",
+                  "location": "Timber Studio Gallery",
+                  "category": "Exhibition",
+                  "title": "Sustainable Architecture Winter Model Pin-Up",
+                  "description": "First- and second-year architecture students present passive-solar timber housing models to visiting local architects."
+                },
+                {
+                  "id": "evt-3",
+                  "date": "February 19, 2027",
+                  "time": "3:00 PM – 5:00 PM",
+                  "location": "Broadcast & Media Room",
+                  "category": "Colloquium",
+                  "title": "Community Reporting & Audio Storytelling Roundtable",
+                  "description": "Regional radio editors share practical advice on field interviewing, fact-checking, and narrative structure."
+                },
+                {
+                  "id": "evt-4",
+                  "date": "March 12, 2027",
+                  "time": "11:00 AM – 2:00 PM",
+                  "location": "Commons Hall",
+                  "category": "Career Fair",
+                  "title": "Annual Internship & Civic Employer Showcase",
+                  "description": "Meet directors from over 35 regional clinics, accounting firms, design practices, and research groups."
+                }
+              ]
+            }
+          }
+        },
+        "AlumniPage": {
+          "variants": {
+            "EducationAlumniPage": {
+              "banner": {
+                "eyebrow": "Former Students",
+                "title": "Our",
+                "titleAccent": "Graduates",
+                "subtitle": "See what students who finished their studies at Beacon Scholars are doing today and how they stay connected.",
+                "paths": [
+                  {
+                    "id": "al-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "al-cur",
+                    "label": "Our Graduates"
+                  }
+                ]
+              },
+              "introTitle": "Staying in Touch After Graduation",
+              "introText": "Finishing college here does not mean saying goodbye for good. Every year, former students come back to chat with current classes, look over student work, and share honest advice about finding a first job.",
+              "stories": [
+                {
+                  "id": "als-1",
+                  "name": "Daniela Ortiz",
+                  "cohort": "Finished B.Com. in 2021",
+                  "role": "Tax Associate at Harborview Accounting",
+                  "story": "Helping local families with their taxes during my spring term gave me real practice before I ever graduated. Now I come back each winter to answer questions for second-year students."
+                },
+                {
+                  "id": "als-2",
+                  "name": "Samuel Chen",
+                  "cohort": "Finished Architecture in 2020",
+                  "role": "Junior Architect at Civic Timber",
+                  "story": "Building wooden models by hand taught me how real rooms and roofs fit together. Two students who were a year behind me in the studio now work on my team."
+                },
+                {
+                  "id": "als-3",
+                  "name": "Nadia Patel",
+                  "cohort": "Finished Healthcare in 2022",
+                  "role": "Clinic Coordinator at Valley Health",
+                  "story": "My class project on shortening patient wait times is still how I organize our front desk today. My teachers made sure I felt ready before my first day at work."
+                }
+              ],
+              "chaptersTitle": "How Former Students Help",
+              "chapters": [
+                {
+                  "id": "alc-1",
+                  "badge": "Friendly Advice",
+                  "title": "Chatting with Seniors",
+                  "description": "Past students pair up with final-year students for a monthly coffee or phone call to talk about job interviews and next steps.",
+                  "meta": "85 former students helping"
+                },
+                {
+                  "id": "alc-2",
+                  "badge": "Work Experience",
+                  "title": "Short Office Visits",
+                  "description": "Graduates invite current students to visit their workplaces for a week or two so they can see what a real workday looks like.",
+                  "meta": "40+ friendly workplaces"
+                },
+                {
+                  "id": "alc-3",
+                  "badge": "Yearly Reunion",
+                  "title": "October Campus Dinner",
+                  "description": "Every autumn, former students come back to the courtyard for a casual dinner and to catch up with their old teachers.",
+                  "meta": "Held every October"
+                }
+              ]
+            }
+          }
+        },
+        "LibraryPage": {
+          "variants": {
+            "EducationLibraryPage": {
+              "banner": {
+                "eyebrow": "Study & Research",
+                "title": "Oakwood",
+                "titleAccent": "Library",
+                "subtitle": "A quiet, sunlit sanctuary with 42,000 print volumes, research librarians, and comfortable group study rooms.",
+                "paths": [
+                  {
+                    "id": "li-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "li-cur",
+                    "label": "Library"
+                  }
+                ]
+              },
+              "overviewTitle": "Built for Deep Reading & Calm Focus",
+              "overviewText": "Whether you need a silent oak carrel for thesis writing or a glass-walled room for group economics prep, the Oakwood Library is the quiet heart of campus.",
+              "image": "/images/gallery/gallery-library.jpg",
+              "imageAlt": "Students reading in the sunlit Oakwood Library hall",
+              "hoursTitle": "Reading Room Hours",
+              "hours": [
+                {
+                  "id": "lh-1",
+                  "day": "Monday – Friday",
+                  "time": "8:00 AM – 10:00 PM"
+                },
+                {
+                  "id": "lh-2",
+                  "day": "Saturday",
+                  "time": "9:00 AM – 8:00 PM"
+                },
+                {
+                  "id": "lh-3",
+                  "day": "Sunday",
+                  "time": "11:00 AM – 6:00 PM"
+                }
+              ],
+              "collections": [
+                {
+                  "id": "lic-1",
+                  "badge": "Print & Archives",
+                  "title": "42,000 Curated Volumes",
+                  "description": "Focused collections across economics, architecture monographs, clinical psychology, and civic history.",
+                  "meta": "24/7 online catalog"
+                },
+                {
+                  "id": "lic-2",
+                  "badge": "Librarian Help",
+                  "title": "Citation & Research Desk",
+                  "description": "Drop-in guidance on source verification, statistical databases, and thesis formatting.",
+                  "meta": "Weekdays 9 AM – 5 PM"
+                },
+                {
+                  "id": "lic-3",
+                  "badge": "Study Rooms",
+                  "title": "Six Bookable Group Rooms",
+                  "description": "Equipped with large tables and whiteboards for small-group seminar preparation.",
+                  "meta": "Free student booking"
+                }
+              ]
+            }
+          }
+        },
+        "HostelPage": {
+          "variants": {
+            "EducationHostelPage": {
+              "banner": {
+                "eyebrow": "Student Residences",
+                "title": "Campus",
+                "titleAccent": "Hostels",
+                "subtitle": "Safe, clean, and welcoming residence halls a short walk from classrooms, studios, and the dining commons.",
+                "paths": [
+                  {
+                    "id": "ho-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ho-cur",
+                    "label": "Student Hostels"
+                  }
+                ]
+              },
+              "introTitle": "A Calm Place to Live & Study",
+              "introText": "Oakwood Hall and Cedar House provide bright furnished rooms, warm common lounges, nutritious daily meals, and live-in resident advisors.",
+              "image": "/images/campus/student-hostel.jpg",
+              "imageAlt": "Bright modern student residence lounge with wooden tables and plants",
+              "amenities": [
+                {
+                  "id": "hoa-1",
+                  "badge": "Rooms",
+                  "title": "Single & Twin Furnished Rooms",
+                  "description": "Solid wood desks, reading lamps, wardrobe storage, and large windows overlooking the quad.",
+                  "meta": "Guaranteed for Year 1"
+                },
+                {
+                  "id": "hoa-2",
+                  "badge": "Dining",
+                  "title": "Freshly Cooked Meal Plan",
+                  "description": "Balanced breakfast, lunch, and dinner served daily with vegetarian and allergen-aware options.",
+                  "meta": "Included in housing"
+                },
+                {
+                  "id": "hoa-3",
+                  "badge": "Safety",
+                  "title": "24/7 Resident Support & Security",
+                  "description": "Keycard entry, resident faculty wardens, and campus nurse on call.",
+                  "meta": "Peace of mind for families"
+                }
+              ],
+              "rulesTitle": "Community Living Standards",
+              "rules": [
+                "Quiet study hours observed from 10:00 PM to 7:00 AM on weeknights",
+                "Visitor sign-in required at the front reception desk",
+                "Weekly housekeeping for shared lounges, kitchens, and hallways",
+                "Dedicated quiet-floor option available upon housing application"
+              ]
+            }
+          }
+        },
+        "StudentSupportPage": {
+          "variants": {
+            "EducationStudentSupportPage": {
+              "banner": {
+                "eyebrow": "Care & Wellbeing",
+                "title": "Student",
+                "titleAccent": "Support",
+                "subtitle": "Academic tutoring, confidential counseling, learning accommodations, and peer mentoring—all included in tuition.",
+                "paths": [
+                  {
+                    "id": "ss-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ss-cur",
+                    "label": "Student Support"
+                  }
+                ]
+              },
+              "introTitle": "Support That Meets You Early",
+              "introText": "Adjusting to college life takes time. Our support center brings together writing tutors, wellness counselors, and disability coordinators under one roof.",
+              "services": [
+                {
+                  "id": "sss-1",
+                  "badge": "Academic",
+                  "title": "Writing & Quantitative Center",
+                  "description": "Drop-in one-on-one help with essay structure, citations, economics math, and exam prep.",
+                  "meta": "Mon – Fri, 10 AM – 6 PM"
+                },
+                {
+                  "id": "sss-2",
+                  "badge": "Wellbeing",
+                  "title": "Confidential Campus Counseling",
+                  "description": "Free, private appointments with licensed counselors for stress, homesickness, or personal challenges.",
+                  "meta": "Same-week appointments"
+                },
+                {
+                  "id": "sss-3",
+                  "badge": "Accessibility",
+                  "title": "Learning Accommodations Office",
+                  "description": "Tailored exam timing, note-taking support, and accessible studio workstations.",
+                  "meta": "Coordinated every term"
+                }
+              ],
+              "emergencyNote": "Need to speak with a student advisor right away? Call our Student Support Desk at +1 00000 00000 or email info@xyz.com.",
+              "ctaLabel": "Contact Student Support",
+              "ctaHref": "/contact"
+            }
+          }
+        },
+        "ResearchPage": {
+          "variants": {
+            "EducationResearchPage": {
+              "banner": {
+                "eyebrow": "Inquiry & Craft",
+                "title": "Research &",
+                "titleAccent": "Workshops",
+                "subtitle": "Undergraduate field studies, studio material testing, and community health audits guided closely by faculty.",
+                "paths": [
+                  {
+                    "id": "re-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "re-cur",
+                    "label": "Research & Workshops"
+                  }
+                ]
+              },
+              "introTitle": "Learning by Investigating Real Questions",
+              "introText": "At Beacon Scholars, research is not locked away for graduate students alone. Every undergraduate completes a mentored field project or studio inquiry.",
+              "workshops": [
+                {
+                  "id": "rew-1",
+                  "badge": "Economics",
+                  "title": "Regional Household & Labor Survey",
+                  "description": "Students design questionnaires, clean survey data, and publish an annual cost-of-living brief.",
+                  "meta": "Led by Prof. David Okafor"
+                },
+                {
+                  "id": "rew-2",
+                  "badge": "Architecture",
+                  "title": "Low-Carbon Timber & Daylight Lab",
+                  "description": "Hands-on testing of passive solar shading, insulation assemblies, and reclaimed joinery.",
+                  "meta": "Led by Prof. Thomas Reid"
+                },
+                {
+                  "id": "rew-3",
+                  "badge": "Health & Psychology",
+                  "title": "Community Clinic Workflow & Wellbeing Study",
+                  "description": "Observational field studies helping local clinics reduce wait times and improve patient comfort.",
+                  "meta": "Led by Dr. Bennett & Dr. Kulkarni"
+                }
+              ],
+              "grantsTitle": "Student Fieldwork Micro-Grants",
+              "grants": [
+                {
+                  "id": "reg-1",
+                  "heading": "Summer Research Stipends",
+                  "body": "Students selected for summer faculty-mentored projects receive a living stipend and travel support for field interviews or archive visits.",
+                  "bullets": [
+                    "Open to second- and third-year undergraduates",
+                    "Includes weekly faculty supervision and poster presentation",
+                    "Co-authorship opportunities on regional policy papers"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "DownloadsPage": {
+          "variants": {
+            "EducationDownloadsPage": {
+              "banner": {
+                "eyebrow": "Forms & Handbooks",
+                "title": "Downloads &",
+                "titleAccent": "Prospectus",
+                "subtitle": "Quick access to academic calendars, program syllabi, scholarship checklists, and campus residence guides.",
+                "paths": [
+                  {
+                    "id": "dl-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "dl-cur",
+                    "label": "Downloads"
+                  }
+                ]
+              },
+              "categories": [
+                {
+                  "id": "dlc-1",
+                  "title": "Admissions & Prospectuses",
+                  "items": [
+                    {
+                      "id": "dli-1",
+                      "title": "2026–2027 Undergraduate & Diploma Prospectus",
+                      "format": "Handbook",
+                      "size": "Course Summaries & Fees",
+                      "description": "Complete overview of all six programs, seminar sizes, and internship pathways.",
+                      "href": "/programs",
+                      "actionLabel": "View Programs"
+                    },
+                    {
+                      "id": "dli-2",
+                      "title": "Scholarship & Family Bursary Guide",
+                      "format": "Checklist",
+                      "size": "Aid & Deadlines",
+                      "description": "Step-by-step instructions for merit awards and need-based tuition reductions.",
+                      "href": "/scholarships",
+                      "actionLabel": "View Scholarships"
+                    }
+                  ]
+                },
+                {
+                  "id": "dlc-2",
+                  "title": "Current Student Resources",
+                  "items": [
+                    {
+                      "id": "dli-3",
+                      "title": "2026–2027 Academic & Examination Calendar",
+                      "format": "Schedule",
+                      "size": "Term Dates",
+                      "description": "Term start dates, mid-term pin-ups, winter exams, and spring convocation.",
+                      "href": "/examinations",
+                      "actionLabel": "View Calendar"
+                    },
+                    {
+                      "id": "dli-4",
+                      "title": "Oakwood & Cedar Residence Hall Handbook",
+                      "format": "Guide",
+                      "size": "Housing Rules",
+                      "description": "Room amenities, meal plan hours, and quiet study guidelines for residents.",
+                      "href": "/hostel",
+                      "actionLabel": "View Housing"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "FaqPage": {
+          "variants": {
+            "EducationFaqPage": {
+              "banner": {
+                "eyebrow": "Help Center",
+                "title": "Frequently Asked",
+                "titleAccent": "Questions",
+                "subtitle": "Answers for prospective students and parents about admissions, tuition, housing, and daily campus life.",
+                "paths": [
+                  {
+                    "id": "fq-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "fq-cur",
+                    "label": "FAQ"
+                  }
+                ]
+              },
+              "categories": [
+                {
+                  "id": "fqc-1",
+                  "title": "Admissions & Eligibility",
+                  "items": [
+                    {
+                      "id": "fqa-1",
+                      "question": "When do applications open for the next intake?",
+                      "answer": "Applications for the Autumn intake open in November, with priority scholarship review on March 31. Spring intake advising opens in September."
+                    },
+                    {
+                      "id": "fqa-2",
+                      "question": "Do I need a portfolio for Sustainable Architecture?",
+                      "answer": "Yes, we ask for 6 to 10 pages of sketches, photographs, or craft projects you have made—polished CAD renders are not required."
+                    }
+                  ]
+                },
+                {
+                  "id": "fqc-2",
+                  "title": "Academics & Campus Life",
+                  "items": [
+                    {
+                      "id": "fqa-3",
+                      "question": "What is the maximum class size?",
+                      "answer": "Seminars and studio workshops are strictly capped at 18 students so every voice is heard."
+                    },
+                    {
+                      "id": "fqa-4",
+                      "question": "Are internships guaranteed or arranged by the college?",
+                      "answer": "Every student receives structured placement support and vetted introductions through our 110+ regional employer partners."
+                    }
+                  ]
+                }
+              ],
+              "ctaTitle": "Still have a question for our advisors?",
+              "ctaSubtitle": "Call +1 00000 00000 or send us a message and we will respond within one business day.",
+              "ctaLabel": "Contact Admissions",
+              "ctaHref": "/contact"
+            }
+          }
+        },
+        "BlogPage": {
+          "variants": {
+            "EducationBlogPage": {
+              "banner": {
+                "eyebrow": "Stories & Journal",
+                "title": "Campus",
+                "titleAccent": "Journal",
+                "subtitle": "Essays from faculty, student reflections from field internships, and practical advice for choosing a college.",
+                "paths": [
+                  {
+                    "id": "bl-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "bl-cur",
+                    "label": "Blog"
+                  }
+                ]
+              },
+              "readMoreLabel": "Read Article",
+              "viewAllLabel": "View All Articles",
+              "backToBlogLabel": "Back to All Articles",
+              "relatedTitle": "More From Campus Journal",
+              "takeawaysTitle": "Key Takeaways",
+              "ctaTitle": "Want to See Our Seminars in Person?",
+              "ctaSubtitle": "Book a weekday campus tour with your family and sit in on a live class.",
+              "ctaLabel": "Book a Campus Visit",
+              "ctaHref": "/admissions",
+              "byLabel": "Written by",
+              "notFoundTitle": "Article Not Found",
+              "notFoundSubtitle": "The requested journal article could not be found. Browse our latest campus essays below.",
+              "posts": [
+                {
+                  "id": "why-small-seminars-matter",
+                  "title": "Why Eighteen Seats at a Table Changes How You Learn",
+                  "category": "Teaching & Mentorship",
+                  "date": "December 2, 2026",
+                  "readTime": "6 min read",
+                  "author": "Dr. Claire Bennett",
+                  "image": "/images/campus/about-seminar.jpg",
+                  "alt": "Students and professor discussing around a wooden seminar table",
+                  "excerpt": "When a classroom shrinks from two hundred seats to eighteen, students stop hiding in the back row and start testing ideas out loud.",
+                  "pullQuote": "Real intellectual confidence rarely grows in a crowded lecture hall. It grows when someone knows your name, reads your draft line by line, and asks you what you really think.",
+                  "keyTakeaways": [
+                    "Every seminar and workshop at Beacon Scholars is capped at 18 students.",
+                    "Faculty catch misunderstandings in week two instead of after final exams.",
+                    "Students practice speaking clearly, listening closely, and defending ideas with evidence.",
+                    "Written feedback on essays and lab reports helps quiet learners gain confidence early."
+                  ],
+                  "content": [
+                    "In a large lecture hall, it is easy to take neat notes for three years without ever having your reasoning questioned in real time. You can sit near the back, copy slides into a notebook, and pass exams purely on short-term memory. At Beacon Scholars, we cap every seminar at eighteen students because real intellectual confidence grows in conversation.",
+                    "When you sit across from seventeen peers and a faculty mentor around a wooden table, you cannot stay passive for long. You learn how to listen carefully to someone else’s point, disagree respectfully without raising your voice, and back up your own argument with clear evidence.",
+                    "Parents often ask us during campus tours whether smaller classes move at a slower pace. In practice, they move deeper and faster. Because a professor reads every student’s short weekly paper personally, small misunderstandings are caught in week two rather than surfacing after final exams.",
+                    "There is also a quieter benefit that families notice by the end of the first semester: students who were shy in high school begin speaking up naturally. When a room feels safe and respectful, asking a sincere question stops feeling risky.",
+                    "Small seminars also make faculty office hours feel welcoming rather than intimidating. Students already know their teacher’s voice and humor from Tuesday morning discussion, so knocking on an office door on Thursday afternoon feels like a normal continuation of class.",
+                    "Long after graduation, employers rarely ask what score you got on a multiple-choice test. They notice whether you can explain a tricky problem clearly to a teammate, listen to feedback without getting defensive, and write a plain, honest memo. Eighteen seats at a table prepares you for exactly that."
+                  ]
+                },
+                {
+                  "id": "choosing-an-internship-that-teaches",
+                  "title": "What Makes a Student Internship Actually Worth Your Time",
+                  "category": "Career Guidance",
+                  "date": "November 21, 2026",
+                  "readTime": "6 min read",
+                  "author": "Prof. David Okafor",
+                  "image": "/images/programs/prog-data-economics.jpg",
+                  "alt": "Students reviewing economic data and notebooks together",
+                  "excerpt": "Good internships give students real responsibility paired with steady supervision—not busywork in a corner.",
+                  "pullQuote": "Before any organization joins our internship network, we ask one plain question: what real project will a student help build or improve during those twelve weeks?",
+                  "keyTakeaways": [
+                    "Every student completes a supervised 12-to-16-week placement in their final year.",
+                    "Partner workplaces assign a named mentor alongside bi-weekly faculty check-ins.",
+                    "Students graduate with tested work samples they can walk through in job interviews.",
+                    "Over 110 regional clinics, studios, firms, and civic offices host our cohorts."
+                  ],
+                  "content": [
+                    "Too many college internships sound impressive on paper while offering very little learning day to day. A student arrives eager to contribute, only to spend ten weeks sorting folders or watching meetings from the sidelines without context.",
+                    "Before any organization joins our internship network at Beacon Scholars, our faculty advisors sit down with the workplace manager and ask one plain question: what real work will this student actually touch during their twelve to sixteen weeks with you?",
+                    "In Applied Data & Economics, that might mean cleaning a regional housing or bus-ridership spreadsheet and drafting a two-page summary for a town council meeting. In Healthcare Management, it means shadowing clinic reception leads to map where patient check-in delays happen.",
+                    "Just as important as the project itself is supervision. Every partner workplace agrees to assign a named mentor who meets with the student each week, while our own faculty check in every other week to make sure the workload is fair and educational.",
+                    "Students also keep a short weekly reflection log. Writing down what went wrong in a spreadsheet, or how a patient conversation was handled calmly, turns everyday office tasks into lasting professional judgment.",
+                    "The result is simple: when graduates sit down for their first full-time job interviews, they do not have to rely on vague buzzwords. They can open their portfolio, point to a real problem they helped solve, and explain what they learned from it."
+                  ]
+                },
+                {
+                  "id": "craft-in-sustainable-architecture",
+                  "title": "Learning Daylight and Timber Before Software",
+                  "category": "Studio Craft",
+                  "date": "November 9, 2026",
+                  "readTime": "5 min read",
+                  "author": "Prof. Thomas Reid",
+                  "image": "/images/programs/prog-architecture.jpg",
+                  "alt": "Architecture students working on a balsa wood scale model",
+                  "excerpt": "Why our architecture students spend their first year cutting balsa wood, sketching brick courtyards, and measuring real sunlight.",
+                  "pullQuote": "A glossy screen render can hide a dark, stuffy room. A wooden scale model held up to morning sunlight never lies.",
+                  "keyTakeaways": [
+                    "First-year studio students learn hand drafting and physical model-making first.",
+                    "Every architecture student gets their own dedicated studio drafting desk.",
+                    "Daylighting, cross-ventilation, and timber joinery are tested with physical prototypes.",
+                    "Practicing local architects review student models at biannual studio juries."
+                  ],
+                  "content": [
+                    "Modern architectural software is wonderful for final presentations, but it has a quiet trap for beginners: digital rendering tools can make almost any building look dramatic on a glowing screen, even when its actual rooms would be dark, overheated, or awkward to build.",
+                    "That is why our Sustainable Architecture students spend their first year working primarily with pencils, scale rulers, basswood, and recycled cardboard before touching heavy modeling suites.",
+                    "When you cut a wooden roof truss by hand and place your model in the courtyard sun to watch where shadows fall at ten in the morning and four in the afternoon, you develop an instinct for daylight and airflow that no tutorial video can replace.",
+                    "Students also visit local timber workshops, historic brick warehouses, and community housing sites across New York. Seeing how water drains off a real roof edge or how thick a wall needs to be to hold winter warmth grounds every studio sketch in physical reality.",
+                    "Twice each year, practicing architects from regional studios join our faculty for open pin-up juries. They pick up student models, turn them upside down, and ask thoughtful questions about structure, budget, and neighborhood fit.",
+                    "Employers tell us repeatedly that this grounded studio habit sets our graduates apart. When they do open drafting software in year two, they already know what good light, honest materials, and comfortable human proportions feel like."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "PrivacyPolicyPage": {
+          "variants": {
+            "EducationPrivacyPolicyPage": {
+              "banner": {
+                "eyebrow": "Legal & Compliance",
+                "title": "Privacy",
+                "titleAccent": "Policy",
+                "subtitle": "How Beacon Scholars handles student inquiry details, academic records, and website communications responsibly.",
+                "paths": [
+                  {
+                    "id": "pp-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "pp-cur",
+                    "label": "Privacy Policy"
+                  }
+                ]
+              },
+              "lastUpdated": "Last Updated: December 2026",
+              "sections": [
+                {
+                  "id": "pp-1",
+                  "heading": "1. Information You Share With Us",
+                  "body": "When you submit an admissions inquiry, book a campus tour, or request a callback, we collect only the contact details and academic preferences you choose to provide.",
+                  "bullets": [
+                    "Name, phone number, and email address for advisor follow-up",
+                    "Program of interest and inquiry notes",
+                    "We never sell or rent student or parent contact details to third parties"
+                  ]
+                },
+                {
+                  "id": "pp-2",
+                  "heading": "2. How We Use Inquiry Data",
+                  "body": "Your information is used strictly by our admissions counselors and academic registrars to answer questions, schedule visits, and process applications.",
+                  "bullets": [
+                    "Responding to program and scholarship questions",
+                    "Coordinating campus tours and faculty meetings",
+                    "Sharing official academic calendar updates upon request"
+                  ]
+                },
+                {
+                  "id": "pp-3",
+                  "heading": "3. Questions & Data Requests",
+                  "body": "You may request to review, update, or remove your inquiry details at any time by contacting our office at info@xyz.com or +1 00000 00000.",
+                  "bullets": [
+                    "Written requests answered within five business days",
+                    "Address: 123 Main St, New York, NY, USA"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "TermsPage": {
+          "variants": {
+            "EducationTermsPage": {
+              "banner": {
+                "eyebrow": "Legal & Governance",
+                "title": "Terms of",
+                "titleAccent": "Use",
+                "subtitle": "Guidelines governing the use of the Beacon Scholars website, academic catalogs, and admissions information.",
+                "paths": [
+                  {
+                    "id": "tm-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "tm-cur",
+                    "label": "Terms of Use"
+                  }
+                ]
+              },
+              "lastUpdated": "Last Updated: December 2026",
+              "sections": [
+                {
+                  "id": "tm-1",
+                  "heading": "1. Academic Catalog Accuracy",
+                  "body": "Beacon Scholars makes every effort to keep program descriptions, schedules, and tuition guidance accurate. Official enrollment agreements supersede website summaries.",
+                  "bullets": [
+                    "Course schedules may be adjusted prior to term start",
+                    "Scholarship awards are confirmed in official offer letters"
+                  ]
+                },
+                {
+                  "id": "tm-2",
+                  "heading": "2. Intellectual Property",
+                  "body": "All written materials, syllabi, photographs, and logos on this website belong to Beacon Scholars and may not be republished for commercial use without permission.",
+                  "bullets": [
+                    "Prospective students may print brochures for personal family review",
+                    "Attribution required for press or academic citations"
+                  ]
+                },
+                {
+                  "id": "tm-3",
+                  "heading": "3. Contact & Governing Office",
+                  "body": "Questions regarding these terms may be directed to our administration desk at 123 Main St, New York, NY, USA or info@xyz.com.",
+                  "bullets": [
+                    "Admissions Desk: +1 00000 00000"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "SitemapPage": {
+          "variants": {
+            "EducationSitemapPage": {
+              "banner": {
+                "eyebrow": "Site Map",
+                "title": "Site",
+                "titleAccent": "Map",
+                "subtitle": "Browse every page, academic program, partner board, faculty profile, and journal article on Beacon Scholars.",
+                "paths": [
+                  {
+                    "id": "sm-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "sm-cur",
+                    "label": "Site Map"
+                  }
+                ]
+              },
+              "groups": [
+                {
+                  "id": "smg-main",
+                  "title": "Main Pages",
+                  "links": [
+                    {
+                      "id": "sml-1",
+                      "label": "Home",
+                      "href": "/"
+                    },
+                    {
+                      "id": "sml-2",
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "id": "sml-5",
+                      "label": "Campus & Facilities",
+                      "href": "/campus"
+                    },
+                    {
+                      "id": "sml-6",
+                      "label": "Admissions Guide",
+                      "href": "/admissions"
+                    },
+                    {
+                      "id": "sml-14",
+                      "label": "Our Graduates",
+                      "href": "/alumni"
+                    },
+                    {
+                      "id": "sml-7",
+                      "label": "Contact Admissions",
+                      "href": "/contact"
+                    },
+                    {
+                      "id": "sml-sm",
+                      "label": "Site Map",
+                      "href": "/sitemap"
+                    }
+                  ]
+                },
+                {
+                  "id": "smg-programs",
+                  "title": "Academic Programs",
+                  "links": [
+                    {
+                      "id": "sml-8",
+                      "label": "All Programs Overview",
+                      "href": "/programs"
+                    },
+                    {
+                      "id": "sml-p1",
+                      "label": "B.Sc. Applied Data & Economics",
+                      "href": "/programs/prog-applied-data-economics"
+                    },
+                    {
+                      "id": "sml-p2",
+                      "label": "B.Des. Sustainable Architecture",
+                      "href": "/programs/prog-sustainable-architecture"
+                    },
+                    {
+                      "id": "sml-p3",
+                      "label": "B.A. Clinical Psychology",
+                      "href": "/programs/prog-clinical-psychology"
+                    },
+                    {
+                      "id": "sml-p4",
+                      "label": "B.A. Journalism & Media",
+                      "href": "/programs/prog-journalism-media"
+                    },
+                    {
+                      "id": "sml-p5",
+                      "label": "PGD Healthcare Management",
+                      "href": "/programs/prog-healthcare-management"
+                    },
+                    {
+                      "id": "sml-p6",
+                      "label": "B.Com. Modern Commerce & Taxation",
+                      "href": "/programs/prog-modern-commerce-taxation"
+                    }
+                  ]
+                },
+                {
+                  "id": "smg-student",
+                  "title": "Student Resources",
+                  "links": [
+                    {
+                      "id": "sml-9",
+                      "label": "Placements & Internships",
+                      "href": "/placements"
+                    },
+                    {
+                      "id": "sml-10",
+                      "label": "Scholarships & Aid",
+                      "href": "/scholarships"
+                    },
+                    {
+                      "id": "sml-11",
+                      "label": "Examinations & Assessment",
+                      "href": "/examinations"
+                    },
+                    {
+                      "id": "sml-15",
+                      "label": "Oakwood Library",
+                      "href": "/library"
+                    },
+                    {
+                      "id": "sml-16",
+                      "label": "Student Hostels",
+                      "href": "/hostel"
+                    },
+                    {
+                      "id": "sml-17",
+                      "label": "Student Support",
+                      "href": "/student-support"
+                    },
+                    {
+                      "id": "sml-19",
+                      "label": "Downloads & Prospectus",
+                      "href": "/downloads"
+                    }
+                  ]
+                },
+                {
+                  "id": "smg-campus",
+                  "title": "Campus Updates & Journal",
+                  "links": [
+                    {
+                      "id": "sml-12",
+                      "label": "Academic Notices",
+                      "href": "/notices"
+                    },
+                    {
+                      "id": "sml-13",
+                      "label": "Events & Workshops",
+                      "href": "/events"
+                    },
+                    {
+                      "id": "sml-18",
+                      "label": "Research & Workshops",
+                      "href": "/research"
+                    },
+                    {
+                      "id": "sml-20",
+                      "label": "Frequently Asked Questions",
+                      "href": "/faq"
+                    },
+                    {
+                      "id": "sml-21",
+                      "label": "Stories & Journal (Blog)",
+                      "href": "/blog"
+                    },
+                    {
+                      "id": "sml-bl1",
+                      "label": "Why Eighteen Seats Changes Learning",
+                      "href": "/blog/why-small-seminars-matter"
+                    },
+                    {
+                      "id": "sml-bl3",
+                      "label": "Daylight & Timber Before Software",
+                      "href": "/blog/craft-in-sustainable-architecture"
+                    }
+                  ]
+                },
+                {
+                  "id": "smg-boards",
+                  "title": "Partner Boards & Faculty",
+                  "links": [
+                    {
+                      "id": "sml-3",
+                      "label": "Affiliations & Partner Boards",
+                      "href": "/affiliations"
+                    },
+                    {
+                      "id": "sml-b1",
+                      "label": "Meridian Higher Education Council",
+                      "href": "/affiliations/board-meridian-council"
+                    },
+                    {
+                      "id": "sml-b2",
+                      "label": "National Guild of Architecture",
+                      "href": "/affiliations/board-national-design-guild"
+                    },
+                    {
+                      "id": "sml-b3",
+                      "label": "Atlantic Board of Commerce",
+                      "href": "/affiliations/board-atlantic-commerce-board"
+                    },
+                    {
+                      "id": "sml-b4",
+                      "label": "Civic Health & Care Alliance",
+                      "href": "/affiliations/board-civic-health-alliance"
+                    },
+                    {
+                      "id": "sml-4",
+                      "label": "Faculty & Mentors Directory",
+                      "href": "/faculty"
+                    },
+                    {
+                      "id": "sml-f1",
+                      "label": "Dr. Claire Bennett",
+                      "href": "/faculty/faculty-claire-bennett"
+                    }
+                  ]
+                },
+                {
+                  "id": "smg-legal",
+                  "title": "Mentors, Articles & Legal",
+                  "links": [
+                    {
+                      "id": "sml-f2",
+                      "label": "Prof. David Okafor",
+                      "href": "/faculty/faculty-david-okafor"
+                    },
+                    {
+                      "id": "sml-f3",
+                      "label": "Dr. Meera Kulkarni",
+                      "href": "/faculty/faculty-meera-kulkarni"
+                    },
+                    {
+                      "id": "sml-f4",
+                      "label": "Prof. Thomas Reid",
+                      "href": "/faculty/faculty-thomas-reid"
+                    },
+                    {
+                      "id": "sml-bl2",
+                      "label": "What Makes an Internship Worth It",
+                      "href": "/blog/choosing-an-internship-that-teaches"
+                    },
+                    {
+                      "id": "sml-l1",
+                      "label": "Privacy Policy",
+                      "href": "/privacy-policy"
+                    },
+                    {
+                      "id": "sml-l2",
+                      "label": "Terms of Use",
+                      "href": "/terms"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "Hero"
+        },
+        {
+          "key": "AboutUs",
+          "component": "AboutUs"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "WhyChooseUs"
+        },
+        {
+          "key": "Journey",
+          "component": "Journey"
+        },
+        {
+          "key": "Affiliations",
+          "component": "Affiliations"
+        },
+        {
+          "key": "Testimonials",
+          "component": "Testimonials"
+        },
+        {
+          "key": "Services",
+          "component": "Services"
+        },
+        {
+          "key": "Counter",
+          "component": "Counter"
+        },
+        {
+          "key": "Team",
+          "component": "Team"
+        },
+        {
+          "key": "VideoShowcase",
+          "component": "VideoShowcase"
+        },
+        {
+          "key": "Gallery",
+          "component": "Gallery"
+        },
+        {
+          "key": "BlogPage",
+          "component": "Blogs"
+        },
+        {
+          "key": "Faq",
+          "component": "Faq"
+        },
+        {
+          "key": "Contact",
+          "component": "Contact"
+        }
+      ]
+    },
+    "about": {
+      "components": [
+        {
+          "key": "AboutPage",
+          "component": "AboutPageContent"
+        },
+        {
+          "key": "AboutUs",
+          "component": "AboutUs"
+        },
+        {
+          "key": "Counter",
+          "component": "Counter"
+        },
+        {
+          "key": "Team",
+          "component": "Team"
+        }
+      ]
+    },
+    "affiliations": {
+      "components": [
+        {
+          "key": "AffiliationsPage",
+          "component": "AffiliationsPageContent"
+        },
+        {
+          "key": "Affiliations",
+          "component": "Affiliations"
+        }
+      ]
+    },
+    "affiliationDetail": {
+      "components": [
+        {
+          "key": "AffiliationsPage",
+          "component": "AffiliationDetailContent"
+        }
+      ]
+    },
+    "programs": {
+      "components": [
+        {
+          "key": "ProgramsPage",
+          "component": "ProgramsPageContent"
+        },
+        {
+          "key": "Services",
+          "component": "Services"
+        }
+      ]
+    },
+    "programDetail": {
+      "components": [
+        {
+          "key": "ProgramsPage",
+          "component": "ProgramDetailContent"
+        }
+      ]
+    },
+    "faculty": {
+      "components": [
+        {
+          "key": "FacultyPage",
+          "component": "FacultyPageContent"
+        },
+        {
+          "key": "Team",
+          "component": "Team"
+        }
+      ]
+    },
+    "facultyDetail": {
+      "components": [
+        {
+          "key": "FacultyPage",
+          "component": "FacultyDetailContent"
+        }
+      ]
+    },
+    "campus": {
+      "components": [
+        {
+          "key": "CampusPage",
+          "component": "CampusPageContent"
+        },
+        {
+          "key": "VideoShowcase",
+          "component": "VideoShowcase"
+        },
+        {
+          "key": "Gallery",
+          "component": "Gallery"
+        }
+      ]
+    },
+    "admissions": {
+      "components": [
+        {
+          "key": "AdmissionsPage",
+          "component": "AdmissionsPageContent"
+        },
+        {
+          "key": "Faq",
+          "component": "Faq"
+        },
+        {
+          "key": "Contact",
+          "component": "Contact"
+        }
+      ]
+    },
+    "contact": {
+      "components": [
+        {
+          "key": "ContactPage",
+          "component": "ContactPageContent"
+        },
+        {
+          "key": "Contact",
+          "component": "Contact"
+        }
+      ]
+    },
+    "placements": {
+      "components": [
+        {
+          "key": "PlacementsPage",
+          "component": "PlacementsPageContent"
+        }
+      ]
+    },
+    "scholarships": {
+      "components": [
+        {
+          "key": "ScholarshipsPage",
+          "component": "ScholarshipsPageContent"
+        }
+      ]
+    },
+    "examinations": {
+      "components": [
+        {
+          "key": "ExaminationsPage",
+          "component": "ExaminationsPageContent"
+        }
+      ]
+    },
+    "notices": {
+      "components": [
+        {
+          "key": "NoticesPage",
+          "component": "NoticesPageContent"
+        }
+      ]
+    },
+    "events": {
+      "components": [
+        {
+          "key": "EventsPage",
+          "component": "EventsPageContent"
+        }
+      ]
+    },
+    "alumni": {
+      "components": [
+        {
+          "key": "AlumniPage",
+          "component": "AlumniPageContent"
+        }
+      ]
+    },
+    "library": {
+      "components": [
+        {
+          "key": "LibraryPage",
+          "component": "LibraryPageContent"
+        }
+      ]
+    },
+    "hostel": {
+      "components": [
+        {
+          "key": "HostelPage",
+          "component": "HostelPageContent"
+        }
+      ]
+    },
+    "studentSupport": {
+      "components": [
+        {
+          "key": "StudentSupportPage",
+          "component": "StudentSupportPageContent"
+        }
+      ]
+    },
+    "research": {
+      "components": [
+        {
+          "key": "ResearchPage",
+          "component": "ResearchPageContent"
+        }
+      ]
+    },
+    "downloads": {
+      "components": [
+        {
+          "key": "DownloadsPage",
+          "component": "DownloadsPageContent"
+        }
+      ]
+    },
+    "faq": {
+      "components": [
+        {
+          "key": "FaqPage",
+          "component": "FaqPageContent"
+        }
+      ]
+    },
+    "blog": {
+      "components": [
+        {
+          "key": "BlogPage",
+          "component": "BlogPageContent"
+        }
+      ]
+    },
+    "blogDetail": {
+      "components": [
+        {
+          "key": "BlogPage",
+          "component": "BlogDetailContent"
+        }
+      ]
+    },
+    "privacyPolicy": {
+      "components": [
+        {
+          "key": "PrivacyPolicyPage",
+          "component": "LegalPageContent"
+        }
+      ]
+    },
+    "terms": {
+      "components": [
+        {
+          "key": "TermsPage",
+          "component": "LegalPageContent"
+        }
+      ]
+    },
+    "sitemap": {
+      "components": [
+        {
+          "key": "SitemapPage",
+          "component": "SitemapPageContent"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+'use client';
+
+import { useState } from 'react';
+import Image from 'next/image';
+import { FiMinus, FiPlus } from 'react-icons/fi';
+import { FaqData } from '@/types/templates.types';
+
+interface FaqProps {
+  data?: FaqData;
+}
+
+export function Faq({ data }: FaqProps) {
+  const [openIndex, setOpenIndex] = useState<number>(0);
+
+  if (!data) return null;
+
+  return (
+    <section
+      id="faq"
+      className="w-full py-10 lg:py-14 bg-[var(--color-bg-soft)] border-t border-[var(--color-border)] overflow-hidden"
+    >
+      <div className="max-w-[1280px] mx-auto px-4 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div className="lg:col-span-5 space-y-5">
+          <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-primary)]">
+            <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+            <span>{data.eyebrow}</span>
+          </span>
+
+          <h2 className="font-[family-name:var(--font-display-site)] text-2xl sm:text-3xl lg:text-4xl font-bold leading-snug text-[var(--color-heading)]">
+            {data.titleWhite}{' '}
+            <span className="text-[var(--color-accent)]">{data.titleAccent}</span>
+          </h2>
+
+          <p className="text-sm sm:text-base text-[var(--color-text)] leading-relaxed">
+            {data.subtitle}
+          </p>
+
+          <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-sm">
+            <Image
+              src={data.image}
+              alt={data.imageAlt}
+              fill
+              unoptimized
+              className="object-cover object-center"
+            />
+          </div>
+        </div>
+
+        <div className="lg:col-span-7 divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
+          {data.items.map((item, idx) => {
+            const isOpen = openIndex === idx;
+            return (
+              <div key={item.id}>
+                <button
+                  type="button"
+                  onClick={() => setOpenIndex(isOpen ? -1 : idx)}
+                  aria-expanded={isOpen}
+                  className="w-full py-5 flex items-center justify-between gap-4 text-left cursor-pointer group"
+                >
+                  <span
+                    className={`font-[family-name:var(--font-display-site)] text-base sm:text-lg font-bold transition-colors ${
+                      isOpen
+                        ? 'text-[var(--color-primary)]'
+                        : 'text-[var(--color-heading)] group-hover:text-[var(--color-primary)]'
+                    }`}
+                  >
+                    {item.question}
+                  </span>
+                  <span
+                    className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors ${
+                      isOpen
+                        ? 'bg-[var(--color-accent)] text-white'
+                        : 'bg-[var(--color-card)] border border-[var(--color-border)] text-[var(--color-primary)]'
+                    }`}
+                  >
+                    {isOpen ? (
+                      <FiMinus className="w-4 h-4" />
+                    ) : (
+                      <FiPlus className="w-4 h-4" />
+                    )}
+                  </span>
+                </button>
+
+                {isOpen && (
+                  <div className="pb-5 text-sm text-[var(--color-text)] leading-relaxed pr-8">
+                    {item.answer}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
