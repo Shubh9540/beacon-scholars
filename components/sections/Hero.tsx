@@ -22,13 +22,13 @@ export function Hero({ data }: HeroProps) {
       />
 
       <div
-        className="absolute inset-0 bg-gradient-to-r from-[#0b2e2b]/90 via-[#0b2e2b]/55 to-transparent"
+        className="absolute inset-0 bg-gradient-to-r from-[#3d1f30]/90 via-[#3d1f30]/55 to-transparent"
         aria-hidden="true"
       />
 
       <div className="relative z-10 w-full max-w-[1280px] mx-auto px-4 lg:px-8">
         <div className="max-w-xl space-y-5">
-          <p className="text-xs sm:text-sm font-semibold tracking-widest uppercase text-[#5eead4]">
+          <p className="text-xs sm:text-sm font-semibold tracking-widest uppercase text-[#f4d58d]">
             {data.eyebrow}
           </p>
 
@@ -43,14 +43,14 @@ export function Hero({ data }: HeroProps) {
           <div className="flex flex-col sm:flex-row gap-3.5 pt-2">
             <Link
               href={data.primaryCtaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#e05a47] hover:bg-[#c94b39] px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#c9973e] hover:bg-[#b3832e] px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors"
             >
               <span>{data.primaryCtaLabel}</span>
               <FiArrowRight className="w-4 h-4" />
             </Link>
             <Link
               href={data.secondaryCtaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-white hover:bg-[#faf8f5] px-6 py-3 text-sm font-semibold text-[#0b2e2b] shadow-md transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-white hover:bg-[#faf7f9] px-6 py-3 text-sm font-semibold text-[#3d1f30] shadow-md transition-colors"
             >
               <FiCalendar className="w-4 h-4" />
               <span>{data.secondaryCtaLabel}</span>

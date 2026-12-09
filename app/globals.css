@@ -3,29 +3,29 @@
 @tailwind utilities;
 
 :root {
-  /* Beacon Scholars Brand Palette (Warm Forest Emerald, Terracotta & Ivory) */
-  --color-primary: #0f766e;
-  --color-primary-dark: #134e4a;
-  --color-primary-deep: #0b2e2b;
-  --color-primary-hover: #115e59;
-  --color-primary-soft: #f0fdfa;
-  --color-accent: #e05a47;
+  /* Beacon Scholars Brand Palette (Deep Plum #74425d, Warm Copper & Porcelain) */
+  --color-primary: #74425d;
+  --color-primary-dark: #5a3148;
+  --color-primary-deep: #3d1f30;
+  --color-primary-hover: #61364d;
+  --color-primary-soft: #f8f1f5;
+  --color-accent: #c9973e;
 
   /* Typography Colors */
-  --color-heading: #1c1917;
-  --color-text: #44403c;
-  --color-text-muted: #78716c;
+  --color-heading: #231920;
+  --color-text: #4a3f46;
+  --color-text-muted: #7d6f77;
 
   /* Surfaces, Borders & Shadows */
-  --color-bg-main: #faf8f5;
-  --color-bg-soft: #f3efe8;
+  --color-bg-main: #faf7f9;
+  --color-bg-soft: #f4edf1;
   --color-card: #ffffff;
-  --color-border: #e7e2d8;
-  --color-shadow: rgba(28, 25, 23, 0.08);
+  --color-border: #e7dce2;
+  --color-shadow: rgba(61, 31, 48, 0.08);
 }
 
 .hero-surface {
-  background: linear-gradient(135deg, #0b2e2b 0%, #134e4a 55%, #0f766e 100%);
+  background: linear-gradient(135deg, #3d1f30 0%, #5a3148 55%, #74425d 100%);
 }
 
 * {
@@ -65,4 +65,3 @@ h3,
 h4 {
   font-family: var(--font-display-site, 'Montserrat', system-ui, sans-serif);
 }
-
