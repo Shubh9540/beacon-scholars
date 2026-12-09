@@ -22,35 +22,36 @@ export function Hero({ data }: HeroProps) {
       />
 
       <div
-        className="absolute inset-0 bg-gradient-to-r from-[#3d1f30]/90 via-[#3d1f30]/55 to-transparent"
+        className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/65 to-transparent"
         aria-hidden="true"
       />
 
       <div className="relative z-10 w-full max-w-[1280px] mx-auto px-4 lg:px-8">
         <div className="max-w-xl space-y-5">
-          <p className="text-xs sm:text-sm font-semibold tracking-widest uppercase text-[#f4d58d]">
+          <p className="text-xs sm:text-sm font-bold tracking-widest uppercase text-[#7a0d12]">
             {data.eyebrow}
           </p>
 
-          <h1 className="font-[family-name:var(--font-display-site)] text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white">
-            {data.headlineWhite} {data.headlineAccent}
+          <h1 className="font-[family-name:var(--font-display-site)] text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-[#1f1213]">
+            <span>{data.headlineWhite} </span>
+            <span className="text-[#7a0d12]">{data.headlineAccent}</span>
           </h1>
 
-          <p className="text-sm sm:text-base text-white/90 leading-relaxed">
+          <p className="text-sm sm:text-base font-medium text-[#1f1213] leading-relaxed">
             {data.subtitle}
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3.5 pt-2">
             <Link
               href={data.primaryCtaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#c9973e] hover:bg-[#b3832e] px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#7a0d12] hover:bg-[#5e080c] px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors"
             >
               <span>{data.primaryCtaLabel}</span>
               <FiArrowRight className="w-4 h-4" />
             </Link>
             <Link
               href={data.secondaryCtaHref}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-white hover:bg-[#faf7f9] px-6 py-3 text-sm font-semibold text-[#3d1f30] shadow-md transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#e0a526] hover:bg-[#c8911b] px-6 py-3 text-sm font-semibold text-[#1f1213] shadow-md transition-colors"
             >
               <FiCalendar className="w-4 h-4" />
               <span>{data.secondaryCtaLabel}</span>

@@ -18,7 +18,7 @@ export function WhyChooseUs({ data }: WhyChooseUsProps) {
       <div className="max-w-[1280px] mx-auto px-4 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div className="lg:col-span-5 space-y-6">
           <div>
-            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#f4d58d] mb-2">
+            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#f6cb63] mb-2">
               <FaGraduationCap className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
@@ -45,7 +45,7 @@ export function WhyChooseUs({ data }: WhyChooseUsProps) {
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
             {data.bullets.map((bullet, idx) => (
               <li key={`wbu-${idx}`} className="flex items-start gap-2 text-xs sm:text-sm text-white/90">
-                <FiCheck className="w-4 h-4 text-[#f4d58d] shrink-0 mt-0.5" />
+                <FiCheck className="w-4 h-4 text-[#f6cb63] shrink-0 mt-0.5" />
                 <span>{bullet}</span>
               </li>
             ))}

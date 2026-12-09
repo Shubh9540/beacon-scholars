@@ -71,7 +71,7 @@ export function ProgramsPageContent({ pageData, servicesData }: ProgramsPageCont
                     unoptimized
                     className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute top-3 left-3 rounded-md bg-[#3d1f30] px-2.5 py-1 text-xs font-semibold text-[#f4d58d] shadow-sm">
+                  <div className="absolute top-3 left-3 rounded-md bg-[#3d0508] px-2.5 py-1 text-xs font-semibold text-[#f6cb63] shadow-sm">
                     {item.level}
                   </div>
                 </div>

@@ -32,7 +32,7 @@ export function VideoShowcase({ data }: VideoShowcaseProps) {
       <div className="max-w-[1280px] mx-auto px-4 lg:px-8">
         <div className="rounded-2xl bg-[var(--color-primary-deep)] text-white p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-xl">
           <div className="lg:col-span-5 space-y-5">
-            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#f4d58d]">
+            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#f6cb63]">
               <FaUniversity className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
