@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { FiCheck } from 'react-icons/fi';
+import { FaGraduationCap } from 'react-icons/fa';
 import { WhyChooseUsData } from '@/types/templates.types';
 
 interface WhyChooseUsProps {
@@ -18,7 +19,7 @@ export function WhyChooseUs({ data }: WhyChooseUsProps) {
         <div className="lg:col-span-5 space-y-6">
           <div>
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#5eead4] mb-2">
-              <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+              <FaGraduationCap className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
             <h2 className="font-[family-name:var(--font-display-site)] text-2xl sm:text-3xl lg:text-4xl font-bold leading-snug text-white">

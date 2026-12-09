@@ -1,8 +1,8 @@
 {
   "common": {
     "theme": {
-      "fontFamily": "DM Sans",
-      "displayFontFamily": "Lora"
+      "fontFamily": "Open Sans",
+      "displayFontFamily": "Montserrat"
     },
     "Footer": {
       "logo": "/main logo/logo.webp",
@@ -2573,10 +2573,110 @@
                       "id": "sml-l2",
                       "label": "Terms of Use",
                       "href": "/terms"
+                    },
+                    {
+                      "id": "sml-ty",
+                      "label": "Thank You Page",
+                      "href": "/thank-you"
+                    },
+                    {
+                      "id": "sml-404",
+                      "label": "404 Error Page",
+                      "href": "/404"
                     }
                   ]
                 }
               ]
+            }
+          }
+        },
+        "NotFoundPage": {
+          "variants": {
+            "EducationNotFoundPage": {
+              "eyebrow": "Page Not Found",
+              "code": "404",
+              "title": "We Could Not Find That",
+              "titleAccent": "Campus Page",
+              "subtitle": "The link you followed may have moved, or the page address was typed slightly differently. Use the buttons below to return to our main campus pages.",
+              "homeLabel": "Back to Home",
+              "homeHref": "/",
+              "programsLabel": "Explore Programs",
+              "programsHref": "/programs",
+              "quickLinksTitle": "Helpful Campus Links",
+              "quickLinks": [
+                {
+                  "id": "nf-1",
+                  "label": "Admissions Guide",
+                  "href": "/admissions"
+                },
+                {
+                  "id": "nf-2",
+                  "label": "Faculty & Mentors",
+                  "href": "/faculty"
+                },
+                {
+                  "id": "nf-3",
+                  "label": "Contact Admissions",
+                  "href": "/contact"
+                },
+                {
+                  "id": "nf-4",
+                  "label": "Site Map",
+                  "href": "/sitemap"
+                }
+              ]
+            }
+          }
+        },
+        "ThankYouPage": {
+          "variants": {
+            "EducationThankYouPage": {
+              "banner": {
+                "eyebrow": "Inquiry Received",
+                "title": "Thank",
+                "titleAccent": "You",
+                "subtitle": "We have received your message and an admissions advisor will be in touch shortly.",
+                "paths": [
+                  {
+                    "id": "ty-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "ty-cur",
+                    "label": "Thank You"
+                  }
+                ]
+              },
+              "eyebrow": "Message Confirmed",
+              "title": "Your Note Is With Our",
+              "titleAccent": "Admissions Desk",
+              "message": "Thank you for writing to Beacon Scholars. Real advisors—not automated bots—read every student and parent inquiry personally.",
+              "nextStepsTitle": "What Happens Next",
+              "nextSteps": [
+                {
+                  "id": "tys-1",
+                  "step": "01",
+                  "title": "Advisor Review",
+                  "description": "An admissions counselor reviews your program questions within one business day."
+                },
+                {
+                  "id": "tys-2",
+                  "step": "02",
+                  "title": "Personal Callback or Email",
+                  "description": "We reach out by phone or email to answer questions on tuition, aid, or housing."
+                },
+                {
+                  "id": "tys-3",
+                  "step": "03",
+                  "title": "Optional Campus Visit",
+                  "description": "You and your family can schedule a weekday morning tour and sit in on a seminar."
+                }
+              ],
+              "homeLabel": "Return to Home",
+              "homeHref": "/",
+              "programsLabel": "Browse Programs",
+              "programsHref": "/programs"
             }
           }
         }
@@ -2901,6 +3001,22 @@
         {
           "key": "SitemapPage",
           "component": "SitemapPageContent"
+        }
+      ]
+    },
+    "notFound": {
+      "components": [
+        {
+          "key": "NotFoundPage",
+          "component": "NotFoundContent"
+        }
+      ]
+    },
+    "thankYou": {
+      "components": [
+        {
+          "key": "ThankYouPage",
+          "component": "ThankYouContent"
         }
       ]
     }

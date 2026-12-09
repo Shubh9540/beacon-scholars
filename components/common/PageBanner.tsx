@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { FiChevronRight, FiHome } from 'react-icons/fi';
+import { FaGraduationCap } from 'react-icons/fa';
 import { PageBannerData } from '@/types/templates.types';
 
 interface PageBannerProps {
@@ -15,7 +16,7 @@ export function PageBanner({ data }: PageBannerProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end border-l-4 border-[var(--color-accent)] pl-5 sm:pl-6">
           <div className="lg:col-span-8 space-y-2.5">
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-primary)]">
-              <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+              <FaGraduationCap className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
 

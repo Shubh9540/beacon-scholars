@@ -125,7 +125,7 @@ export function FacultyDetailContent({ member, pageData }: FacultyDetailContentP
                   <ul className="space-y-2.5">
                     {member.researchInterests.map((item, idx) => (
                       <li key={`${member.id}-r-${idx}`} className="flex items-start gap-2.5 text-sm text-[var(--color-text)]">
-                        <span className="w-2 h-2 rounded-full bg-[var(--color-accent)] shrink-0 mt-2" />
+                        <FiBookOpen className="w-4 h-4 text-[var(--color-accent)] shrink-0 mt-1" />
                         <span>{item}</span>
                       </li>
                     ))}

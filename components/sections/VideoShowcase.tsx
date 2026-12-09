@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
-import { FaPlay } from 'react-icons/fa';
+import { FaPlay, FaUniversity } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';
 import { VideoShowcaseData } from '@/types/templates.types';
 
@@ -33,7 +33,7 @@ export function VideoShowcase({ data }: VideoShowcaseProps) {
         <div className="rounded-2xl bg-[var(--color-primary-deep)] text-white p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-xl">
           <div className="lg:col-span-5 space-y-5">
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#5eead4]">
-              <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+              <FaUniversity className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
 

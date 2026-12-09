@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { FiArrowRight } from 'react-icons/fi';
+import { FaBookOpen } from 'react-icons/fa';
 import { AboutUsData } from '@/types/templates.types';
 
 interface AboutUsProps {
@@ -21,7 +22,7 @@ export function AboutUs({ data, showCta = true }: AboutUsProps) {
       <div className="max-w-[1280px] mx-auto px-4 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
         <div className="lg:col-span-5 space-y-5">
           <span className="inline-flex items-center gap-2 rounded-full bg-[var(--color-card)] border border-[var(--color-border)] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[var(--color-primary)]">
-            <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+            <FaBookOpen className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
             <span>{data.eyebrow}</span>
           </span>
 
@@ -51,60 +52,39 @@ export function AboutUs({ data, showCta = true }: AboutUsProps) {
 
         <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-12 gap-4">
           {firstImg && (
-            <div className="sm:col-span-7 rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-card)] shadow-sm flex flex-col">
-              <div className="relative w-full h-64 sm:h-full min-h-[260px]">
-                <Image
-                  src={firstImg.image}
-                  alt={firstImg.alt}
-                  fill
-                  unoptimized
-                  className="object-cover"
-                />
-              </div>
-              <div className="px-4 py-2.5 bg-[var(--color-card)] border-t border-[var(--color-border)]">
-                <span className="text-xs font-semibold text-[var(--color-primary)]">
-                  {firstImg.styleLabel}
-                </span>
-              </div>
+            <div className="sm:col-span-7 relative w-full h-64 sm:h-full min-h-[260px] rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-card)] shadow-sm">
+              <Image
+                src={firstImg.image}
+                alt={firstImg.alt}
+                fill
+                unoptimized
+                className="object-cover"
+              />
             </div>
           )}
 
           <div className="sm:col-span-5 flex flex-col gap-4">
             {secondImg && (
-              <div className="rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-card)] shadow-sm">
-                <div className="relative w-full aspect-[16/10]">
-                  <Image
-                    src={secondImg.image}
-                    alt={secondImg.alt}
-                    fill
-                    unoptimized
-                    className="object-cover"
-                  />
-                </div>
-                <div className="px-4 py-2 bg-[var(--color-card)] border-t border-[var(--color-border)]">
-                  <span className="text-xs font-semibold text-[var(--color-primary)]">
-                    {secondImg.styleLabel}
-                  </span>
-                </div>
+              <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-card)] shadow-sm">
+                <Image
+                  src={secondImg.image}
+                  alt={secondImg.alt}
+                  fill
+                  unoptimized
+                  className="object-cover"
+                />
               </div>
             )}
 
             {thirdImg && (
-              <div className="rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-card)] shadow-sm">
-                <div className="relative w-full aspect-[16/10]">
-                  <Image
-                    src={thirdImg.image}
-                    alt={thirdImg.alt}
-                    fill
-                    unoptimized
-                    className="object-cover"
-                  />
-                </div>
-                <div className="px-4 py-2 bg-[var(--color-card)] border-t border-[var(--color-border)]">
-                  <span className="text-xs font-semibold text-[var(--color-primary)]">
-                    {thirdImg.styleLabel}
-                  </span>
-                </div>
+              <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-card)] shadow-sm">
+                <Image
+                  src={thirdImg.image}
+                  alt={thirdImg.alt}
+                  fill
+                  unoptimized
+                  className="object-cover"
+                />
               </div>
             )}
           </div>

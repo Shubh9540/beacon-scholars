@@ -585,6 +585,39 @@ export interface LegalPageData {
   sections: ResourceDetailBlock[];
 }
 
+export interface NotFoundPageData {
+  eyebrow: string;
+  code: string;
+  title: string;
+  titleAccent: string;
+  subtitle: string;
+  homeLabel: string;
+  homeHref: string;
+  programsLabel: string;
+  programsHref: string;
+  quickLinksTitle: string;
+  quickLinks: NavLink[];
+}
+
+export interface ThankYouPageData {
+  banner: PageBannerData;
+  eyebrow: string;
+  title: string;
+  titleAccent: string;
+  message: string;
+  nextStepsTitle: string;
+  nextSteps: {
+    id: string;
+    step: string;
+    title: string;
+    description: string;
+  }[];
+  homeLabel: string;
+  homeHref: string;
+  programsLabel: string;
+  programsHref: string;
+}
+
 export interface SitemapGroup {
   id: string;
   title: string;
@@ -672,6 +705,8 @@ export interface EducationSections {
   PrivacyPolicyPage: { variants: { EducationPrivacyPolicyPage: LegalPageData } };
   TermsPage: { variants: { EducationTermsPage: LegalPageData } };
   SitemapPage: { variants: { EducationSitemapPage: SitemapPageData } };
+  NotFoundPage: { variants: { EducationNotFoundPage: NotFoundPageData } };
+  ThankYouPage: { variants: { EducationThankYouPage: ThankYouPageData } };
 }
 
 export interface PageComponentRef {
@@ -718,5 +753,7 @@ export interface EducationTemplateData {
     privacyPolicy: { components: PageComponentRef[] };
     terms: { components: PageComponentRef[] };
     sitemap: { components: PageComponentRef[] };
+    notFound: { components: PageComponentRef[] };
+    thankYou: { components: PageComponentRef[] };
   };
 }

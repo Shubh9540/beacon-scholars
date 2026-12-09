@@ -1,9 +1,10 @@
 'use client';
 
 import { useState, FormEvent } from 'react';
+import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { FiUser, FiPhone, FiMail, FiFileText, FiEdit2 } from 'react-icons/fi';
-import { FaPaperPlane } from 'react-icons/fa';
+import { FaGraduationCap, FaPaperPlane } from 'react-icons/fa';
 import { ContactData } from '@/types/templates.types';
 
 interface ContactProps {
@@ -11,6 +12,7 @@ interface ContactProps {
 }
 
 export function Contact({ data }: ContactProps) {
+  const router = useRouter();
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
@@ -32,6 +34,7 @@ export function Contact({ data }: ContactProps) {
     setEmail('');
     setSubject('');
     setMessage('');
+    router.push('/thank-you');
   };
 
   return (
@@ -43,7 +46,7 @@ export function Contact({ data }: ContactProps) {
         <div className="rounded-2xl bg-[var(--color-bg-soft)] border border-[var(--color-border)] p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           <div className="lg:col-span-5 space-y-5">
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-primary)]">
-              <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+              <FaGraduationCap className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
 

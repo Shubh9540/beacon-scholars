@@ -32,7 +32,7 @@ export default function RootLayout({
 
   const fontStyle = {
     '--font-site': `'${bodyFont}', system-ui, sans-serif`,
-    '--font-display-site': `'${displayFont}', Georgia, serif`,
+    '--font-display-site': `'${displayFont}', system-ui, sans-serif`,
     fontFamily: `'${bodyFont}', system-ui, sans-serif`,
   } as CSSProperties;
 

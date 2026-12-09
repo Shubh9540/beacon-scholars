@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { FiMinus, FiPlus } from 'react-icons/fi';
+import { FaBookOpen } from 'react-icons/fa';
 import { FaqData } from '@/types/templates.types';
 
 interface FaqProps {
@@ -22,7 +23,7 @@ export function Faq({ data }: FaqProps) {
       <div className="max-w-[1280px] mx-auto px-4 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         <div className="lg:col-span-5 space-y-5">
           <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-primary)]">
-            <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+            <FaBookOpen className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
             <span>{data.eyebrow}</span>
           </span>
 

@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { FiChevronLeft, FiChevronRight, FiX } from 'react-icons/fi';
+import { FaUniversity } from 'react-icons/fa';
 import { GalleryData, GalleryItem } from '@/types/templates.types';
 
 interface GalleryProps {
@@ -22,27 +23,17 @@ function GalleryCard({ item, index, wide = false, onOpen }: GalleryCardProps) {
       type="button"
       onClick={() => onOpen(index)}
       aria-label={item.caption}
-      className={`group w-full h-full rounded-2xl overflow-hidden border border-[var(--color-border)] hover:border-[var(--color-primary)] bg-[var(--color-card)] cursor-pointer shadow-sm hover:shadow-md transition-all duration-300 flex flex-col text-left ${
+      className={`group relative w-full min-h-[240px] sm:min-h-[280px] h-full rounded-2xl overflow-hidden border border-[var(--color-border)] hover:border-[var(--color-primary)] bg-[var(--color-card)] cursor-pointer shadow-sm hover:shadow-md transition-all duration-300 ${
         wide ? 'lg:col-span-2' : ''
       }`}
     >
-      <div className={`relative w-full overflow-hidden ${wide ? 'aspect-[16/9]' : 'aspect-[4/3]'}`}>
-        <Image
-          src={item.image}
-          alt={item.alt}
-          fill
-          unoptimized
-          className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-        />
-      </div>
-      <div className="p-4 flex-1 flex items-center justify-between gap-3">
-        <span className="text-sm font-semibold text-[var(--color-heading)] leading-snug">
-          {item.caption}
-        </span>
-        <span className="shrink-0 rounded-full bg-[var(--color-primary-soft)] text-[var(--color-primary)] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider">
-          {item.category}
-        </span>
-      </div>
+      <Image
+        src={item.image}
+        alt={item.alt}
+        fill
+        unoptimized
+        className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+      />
     </button>
   );
 }
@@ -85,7 +76,7 @@ export function Gallery({ data }: GalleryProps) {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 lg:mb-10 pb-6 border-b border-[var(--color-border)]">
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-2">
-              <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+              <FaUniversity className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
             <h2 className="font-[family-name:var(--font-display-site)] text-2xl sm:text-3xl lg:text-4xl font-bold text-[var(--color-heading)] leading-snug">

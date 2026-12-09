@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { FiArrowRight } from 'react-icons/fi';
+import { FaChalkboardTeacher } from 'react-icons/fa';
 import { TeamData } from '@/types/templates.types';
 
 interface TeamProps {
@@ -20,7 +21,7 @@ export function Team({ data, showCta = true }: TeamProps) {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 lg:mb-10 pb-6 border-b border-[var(--color-border)]">
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-2">
-              <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
+              <FaChalkboardTeacher className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
               <span>{data.eyebrow}</span>
             </span>
             <h2 className="font-[family-name:var(--font-display-site)] text-2xl sm:text-3xl lg:text-4xl font-bold text-[var(--color-heading)] leading-snug">
